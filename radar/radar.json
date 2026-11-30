@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T04:50:22Z",
+ "actualizado": "2026-11-30T07:50:26Z",
  "items": [
   {
    "id": "ew-party-bands-4-5-6",
@@ -196,6 +196,20 @@
    "score": 5,
    "foundAt": "2026-11-28",
    "source": "rce.factorialhr.com"
+  },
+  {
+   "id": "suman-party-bands",
+   "title": "Suman: postulación general para party/cover bands de crucero",
+   "org": "Suman Entertainment Group",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://www.sumanent.com/apply.html",
+   "summary": "Agencia que históricamente recluta bandas de 4 y 5 integrantes para cruceros de lujo; tiene un formulario general de postulación, aunque hoy no se ve un aviso puntual activo.",
+   "action": "Mandar postulación con EPK, fotos y videos en vivo por el formulario y quedar en su base para próximos contratos.",
+   "score": 5,
+   "foundAt": "2026-11-30",
+   "source": "sumanent.com"
   }
  ]
 }
