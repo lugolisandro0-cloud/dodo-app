@@ -1,35 +1,74 @@
 {
- "actualizado": "2026-11-15",
- "proxima": "2026-12-01",
+ "actualizado": "2026-12-01",
+ "proxima": "2027-01-01",
  "nota": "Lista para alquilar lo que todavía no tenemos y para reemplazar un equipo que se rompa. Los precios son de lista publicados en la web del proveedor: confirmar siempre por WhatsApp antes de reservar.",
  "rubros": [
-  {"k": "sonido", "n": "Sonido"},
-  {"k": "luces", "n": "Luces"},
-  {"k": "escenario", "n": "Escenarios y tarimas"},
-  {"k": "backline", "n": "Instrumentos y backline"},
-  {"k": "pantallas", "n": "Pantallas y escenografía"},
-  {"k": "service", "n": "Service y reparación"}
+  {
+   "k": "sonido",
+   "n": "Sonido"
+  },
+  {
+   "k": "luces",
+   "n": "Luces"
+  },
+  {
+   "k": "escenario",
+   "n": "Escenarios y tarimas"
+  },
+  {
+   "k": "backline",
+   "n": "Instrumentos y backline"
+  },
+  {
+   "k": "pantallas",
+   "n": "Pantallas y escenografía"
+  },
+  {
+   "k": "service",
+   "n": "Service y reparación"
+  }
  ],
  "emergencia": [
   "Se rompió algo el día del evento: primero SonáPro Backline (atiende de lunes a lunes) o Alquiler de Cámaras (precio por día publicado, por WhatsApp).",
-  "Si es un parlante o una potencia y el evento es en zona norte: Audium (retiro en Saavedra) o Eventos & Tarimas (Vicente López).",
-  "Después del evento, el equipo roto va al service: Zona Acústica para parlantes y drivers; Teslab o SuperService para consolas, interfaces y potencias.",
+  "Si es un parlante o una potencia y el evento es en zona norte: Cooksound (cubre de Vicente López a Pilar, con técnico), Audium (retiro en Saavedra) o Eventos & Tarimas (Vicente López).",
+  "Después del evento, el equipo roto va al service: Zona Acústica para parlantes y drivers; Teslab o SuperService para consolas, interfaces y potencias; Audio Power si queda más cómodo San Isidro.",
+  "Temporada de verano: en Mar del Plata, CamiloRental; en la Costa (Pinamar), LS Producciones; en Punta del Este, Escenarios Uruguay. Pedir presupuesto antes de mediados de diciembre.",
   "Antes de cada temporada, guardar acá abajo los proveedores que mejor respondieron (botón «Guardar en contactos»)."
  ],
  "items": [
   {
    "id": "alquilerdecamaras",
    "name": "Alquiler de Cámaras · Sonido",
-   "rubros": ["sonido"],
+   "rubros": [
+    "sonido"
+   ],
    "zona": "Buenos Aires",
    "que": "Alquiler por día de consolas, parlantes activos, subwoofers, micrófonos inalámbricos y monitores de piso. Precio de cada equipo publicado en la web.",
    "precios": [
-    {"item": "Consola digital Allen & Heath CQ 18T", "precio": "$50.000/día"},
-    {"item": "Parlante Electro Voice 15\" EKX 1000 W", "precio": "$75.000/día"},
-    {"item": "Parlante JBL EON 15\" activo", "precio": "$50.000/día"},
-    {"item": "Sub JBL EON o Electro Voice 18\" 800 W", "precio": "$75.000/día"},
-    {"item": "Monitor de piso 15\" activo 450 W", "precio": "$45.000/día"},
-    {"item": "Inalámbrico de mano Shure/JTS", "precio": "$35.000/día"}
+    {
+     "item": "Consola digital Allen & Heath CQ 18T",
+     "precio": "$50.000/día"
+    },
+    {
+     "item": "Parlante Electro Voice 15\" EKX 1000 W",
+     "precio": "$75.000/día"
+    },
+    {
+     "item": "Parlante JBL EON 15\" activo",
+     "precio": "$50.000/día"
+    },
+    {
+     "item": "Sub JBL EON o Electro Voice 18\" 800 W",
+     "precio": "$75.000/día"
+    },
+    {
+     "item": "Monitor de piso 15\" activo 450 W",
+     "precio": "$45.000/día"
+    },
+    {
+     "item": "Inalámbrico de mano Shure/JTS",
+     "precio": "$35.000/día"
+    }
    ],
    "whatsapp": "5491156308000",
    "web": "https://www.alquilerdecamaras.com.ar/equipos/sonido/",
@@ -38,7 +77,13 @@
   {
    "id": "sondar",
    "name": "Sondar Sonidos",
-   "rubros": ["sonido", "luces", "escenario", "backline", "pantallas"],
+   "rubros": [
+    "sonido",
+    "luces",
+    "escenario",
+    "backline",
+    "pantallas"
+   ],
    "zona": "CABA",
    "que": "20 años en el rubro: sonido, iluminación, escenarios, tarimas, pisos, pistas, backline para bandas, pantallas y proyectores. Todo en un solo proveedor.",
    "tel": "1136372044",
@@ -48,7 +93,12 @@
   {
    "id": "audium",
    "name": "Audium",
-   "rubros": ["sonido", "luces", "escenario", "pantallas"],
+   "rubros": [
+    "sonido",
+    "luces",
+    "escenario",
+    "pantallas"
+   ],
    "zona": "Saavedra, CABA",
    "que": "En el mercado desde 1985. Escenarios móviles para grupos musicales (retiro en Saavedra o con traslado y armado en CABA y GBA), sonido, iluminación y pantallas.",
    "whatsapp": "5491155814503",
@@ -59,7 +109,9 @@
   {
    "id": "eventosytarimas",
    "name": "Eventos & Tarimas",
-   "rubros": ["escenario"],
+   "rubros": [
+    "escenario"
+   ],
    "zona": "Vicente López",
    "que": "Escenarios y pasarelas para eventos. Es el más cerca de Villa Martelli.",
    "tel": "1156157895",
@@ -69,7 +121,9 @@
   {
    "id": "tye",
    "name": "TYE · Tarimas y Escenarios",
-   "rubros": ["escenario"],
+   "rubros": [
+    "escenario"
+   ],
    "zona": "Boulogne (San Isidro)",
    "que": "Tarimas modulares y escenarios para shows, con armado. Blandengues 230, Boulogne.",
    "whatsapp": "5491133216062",
@@ -79,7 +133,9 @@
   {
    "id": "ultraestructuras",
    "name": "Ultraestructuras",
-   "rubros": ["escenario"],
+   "rubros": [
+    "escenario"
+   ],
    "zona": "CABA y GBA",
    "que": "Escenarios modulares, tarimas y plataformas con montaje y desmontaje.",
    "tel": "1137836985",
@@ -89,7 +145,10 @@
   {
    "id": "eiffel",
    "name": "Eventos Eiffel",
-   "rubros": ["escenario", "pantallas"],
+   "rubros": [
+    "escenario",
+    "pantallas"
+   ],
    "zona": "San Isidro · todo el país",
    "que": "Escenarios con y sin techo (Layher), tribunas, vallas y pantallas LED con operador. Más para eventos grandes o al aire libre.",
    "web": "https://eventoseiffel.com/",
@@ -98,7 +157,10 @@
   {
    "id": "sonapro",
    "name": "SonáPro Backline",
-   "rubros": ["backline", "escenario"],
+   "rubros": [
+    "backline",
+    "escenario"
+   ],
    "zona": "Buenos Aires",
    "que": "Alquiler de baterías, platillos, amplificadores de guitarra y bajo, teclados, percusión, soportes y tarimas. Disponibles de lunes a lunes: el primero a llamar si se rompe algo.",
    "tel": "1135226560",
@@ -108,7 +170,9 @@
   {
    "id": "gusteca",
    "name": "Gusteca Drums",
-   "rubros": ["backline"],
+   "rubros": [
+    "backline"
+   ],
    "zona": "Villa Crespo, CABA",
    "que": "Showroom para bateristas con sala de ensayo y alquiler de backline (baterías). Aguirre 924.",
    "whatsapp": "5491161690642",
@@ -119,7 +183,9 @@
   {
    "id": "virney",
    "name": "VIRNEY Backline",
-   "rubros": ["backline"],
+   "rubros": [
+    "backline"
+   ],
    "zona": "Buenos Aires",
    "que": "Alquiler de backline. Contacto por Facebook.",
    "web": "https://www.facebook.com/virneybackline/",
@@ -128,7 +194,12 @@
   {
    "id": "hba",
    "name": "HBA Creative Group (House Buenos Aires)",
-   "rubros": ["sonido", "luces", "pantallas", "escenario"],
+   "rubros": [
+    "sonido",
+    "luces",
+    "pantallas",
+    "escenario"
+   ],
    "zona": "CABA y GBA",
    "que": "Más de 25 años en eventos sociales: DJ, sonido, iluminación, pantallas y tótems LED, pistas de baile, tarimas y escenografía. Tiene cotizador online.",
    "web": "https://housebuenosaires.com/alquiler-de-pantallas-led/",
@@ -137,7 +208,12 @@
   {
    "id": "lsproducciones",
    "name": "LS Producciones",
-   "rubros": ["pantallas", "luces", "sonido", "escenario"],
+   "rubros": [
+    "pantallas",
+    "luces",
+    "sonido",
+    "escenario"
+   ],
    "zona": "CABA, provincia y Pinamar",
    "que": "Pantallas LED, video wall, sonido, iluminación con PAR y bañadores LED, estructuras y escenarios. Sirve para la temporada en la Costa.",
    "web": "https://www.lsproducciones.com.ar/",
@@ -146,7 +222,12 @@
   {
    "id": "casais",
    "name": "Casais Técnica para Eventos",
-   "rubros": ["escenario", "pantallas", "sonido", "luces"],
+   "rubros": [
+    "escenario",
+    "pantallas",
+    "sonido",
+    "luces"
+   ],
    "zona": "CABA",
    "que": "Escenarios modulares, pantallas LED, sonido y luces.",
    "web": "https://www.ineventos.com/ar/casaistecnicaparaeventos",
@@ -155,7 +236,12 @@
   {
    "id": "dydsistems",
    "name": "D&D-Sistems",
-   "rubros": ["luces", "sonido", "escenario", "pantallas"],
+   "rubros": [
+    "luces",
+    "sonido",
+    "escenario",
+    "pantallas"
+   ],
    "zona": "CABA",
    "que": "Más de 30 años: efectos, escenarios, esferas, sonido, iluminación, pantallas y cabinas de DJ.",
    "web": "https://www.ineventos.com/ar/dydsistems",
@@ -164,7 +250,9 @@
   {
    "id": "groupeffect",
    "name": "Group Effect",
-   "rubros": ["pantallas"],
+   "rubros": [
+    "pantallas"
+   ],
    "zona": "Buenos Aires",
    "que": "Pantallas LED P2 curvas modulares (módulos de 50 × 50) para interiores.",
    "web": "https://groupeffect.com.ar/pantallas-led.html",
@@ -173,7 +261,10 @@
   {
    "id": "eventosconexito",
    "name": "Eventos con Éxito SA",
-   "rubros": ["sonido", "pantallas"],
+   "rubros": [
+    "sonido",
+    "pantallas"
+   ],
    "zona": "Núñez, CABA",
    "que": "Equipamiento audiovisual para eventos. Almirante Seguí 2454.",
    "tel": "1148569899",
@@ -182,7 +273,11 @@
   {
    "id": "prg",
    "name": "PRG Argentina",
-   "rubros": ["luces", "sonido", "pantallas"],
+   "rubros": [
+    "luces",
+    "sonido",
+    "pantallas"
+   ],
    "zona": "Olivos (a minutos de Villa Martelli)",
    "que": "Rental grande de producción técnica (4.000 m²). Para shows grandes o si un planner pide producción de nivel alto. Salvador Debenedetti 3895.",
    "web": "https://www.prg.com/ar",
@@ -191,7 +286,9 @@
   {
    "id": "maserati",
    "name": "Paola Maserati Ambientaciones",
-   "rubros": ["pantallas"],
+   "rubros": [
+    "pantallas"
+   ],
    "zona": "Buenos Aires",
    "que": "Ambientación de eventos sociales y corporativos: entelados, alfombrados, escenografías, gráficas y corpóreos. Para fondo de escenario o telón con la marca DODO.",
    "web": "https://caras.perfil.com/noticias/caras-like/paola-maserati-ambientaciones-en-busca-de-tu-espacio-ideal.phtml",
@@ -200,7 +297,9 @@
   {
    "id": "zonaacustica",
    "name": "Zona Acústica",
-   "rubros": ["service"],
+   "rubros": [
+    "service"
+   ],
    "zona": "Caseros",
    "que": "40 años reparando parlantes y drivers (pro, guitarra y bajo), con bobinas de fabricación propia. Sargento Cabral 1684.",
    "tel": "1148430080",
@@ -211,7 +310,9 @@
   {
    "id": "teslab",
    "name": "Teslab",
-   "rubros": ["service"],
+   "rubros": [
+    "service"
+   ],
    "zona": "Ramos Mejía",
    "que": "Service hecho por y para músicos: interfaces, consolas, controladores y equipos analógicos y digitales. Revisión y presupuesto sin costo.",
    "web": "https://www.teslab-service.com.ar/",
@@ -220,7 +321,9 @@
   {
    "id": "superservice",
    "name": "SuperService SRL",
-   "rubros": ["service"],
+   "rubros": [
+    "service"
+   ],
    "zona": "Belgrano / Colegiales, CABA",
    "que": "Service de audio profesional: potencias, bafles y subwoofers activos y pasivos. Garantía escrita, banco de prueba e importan repuestos.",
    "web": "https://www.superservicesrl.com.ar/service-bafles.htm",
@@ -229,7 +332,9 @@
   {
    "id": "hitrack",
    "name": "Hi-Track",
-   "rubros": ["service"],
+   "rubros": [
+    "service"
+   ],
    "zona": "Belgrano, CABA",
    "que": "Reparación integral de parlantes (cono, suspensión, bobinado, tweeter) y de potencias y previos. Av. Cabildo 1587.",
    "tel": "1132069836",
@@ -239,7 +344,9 @@
   {
    "id": "todoaudio",
    "name": "TodoAudio",
-   "rubros": ["service"],
+   "rubros": [
+    "service"
+   ],
    "zona": "Retiran en CABA y GBA",
    "que": "Service de audio, incluidos instrumentos musicales. Retiran el equipo y lo devuelven reparado.",
    "tel": "1153765686",
@@ -249,11 +356,75 @@
   {
    "id": "mlbackline",
    "name": "Mercado Libre · alquiler de backline",
-   "rubros": ["backline", "sonido"],
+   "rubros": [
+    "backline",
+    "sonido"
+   ],
    "zona": "CABA y GBA",
    "que": "Particulares y pequeños rentals que alquilan baterías, amplificadores y sonido. Plan C para una urgencia: revisar el equipo antes de pagar.",
    "web": "https://listado.mercadolibre.com.ar/alquiler-de-backline",
    "fuente": "mercadolibre.com.ar"
+  },
+  {
+   "id": "cooksound",
+   "name": "Cooksound",
+   "rubros": [
+    "sonido",
+    "luces"
+   ],
+   "zona": "Zona norte (Vicente López a Pilar y Escobar)",
+   "que": "Sonido e iluminación con técnico para casamientos, corporativos y shows. Cubren Vicente López, San Isidro, Tigre, Nordelta, Pilar y Escobar, y coordinan audio y luces con un mismo equipo.",
+   "web": "https://www.cook-sound.com/alquiler-de-sonido/zona-norte",
+   "fuente": "cook-sound.com"
+  },
+  {
+   "id": "audiopower",
+   "name": "Audio Power",
+   "rubros": [
+    "sonido",
+    "service"
+   ],
+   "zona": "San Isidro",
+   "que": "Unos 30 años alquilando, vendiendo y reparando equipos de audio y video. Andrés Rolón 424, San Isidro: sirve tanto para alquilar como para llevar algo a arreglar.",
+   "fuente": "argentino.com.ar"
+  },
+  {
+   "id": "audiorental",
+   "name": "Audio Rental · Sonido e Iluminación",
+   "rubros": [
+    "sonido",
+    "luces"
+   ],
+   "zona": "Martínez (San Isidro)",
+   "que": "Alquiler de sonido e iluminación en zona norte. Figura en Edison 1875, Martínez, y también con una dirección en Fondo de la Legua 2276, San Isidro.",
+   "nota": "Datos de directorio: confirmar que siga activo antes de contar con ellos.",
+   "fuente": "argentino.com.ar"
+  },
+  {
+   "id": "camilorental",
+   "name": "CamiloRental",
+   "rubros": [
+    "sonido",
+    "luces",
+    "pantallas"
+   ],
+   "zona": "Mar del Plata y zona",
+   "que": "Más de 40 años en Mar del Plata alquilando sonido, iluminación, pantallas LED, proyección y televisores para eventos. Publica una sección de tarifas 2026 en su web. Para la temporada en la Costa.",
+   "web": "https://www.camilorental.com/",
+   "fuente": "camilorental.com"
+  },
+  {
+   "id": "escenariosuruguay",
+   "name": "Escenarios Uruguay",
+   "rubros": [
+    "escenario",
+    "sonido",
+    "luces"
+   ],
+   "zona": "Uruguay · Punta del Este",
+   "que": "Empresa uruguaya de escenarios y sonido (Yamaha, STS, Powersoft) que hace fiestas y shows en Punta del Este. Opción para fechas de temporada en el Este.",
+   "nota": "Conseguir contacto por Instagram o Google Maps antes de la temporada.",
+   "fuente": "powersoft.com"
   }
  ]
 }
