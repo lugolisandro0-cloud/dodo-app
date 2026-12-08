@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T22:50:09Z",
+ "actualizado": "2026-12-08T01:50:10Z",
  "items": [
   {
    "id": "ew-party-bands-4-5-6",
@@ -224,6 +224,20 @@
    "score": 6,
    "foundAt": "2026-12-01",
    "source": "stagelync.com"
+  },
+  {
+   "id": "rws-rolling-stone-band",
+   "title": "Rolling Stone Band (Holland America) – RWS",
+   "org": "RWS Global / Holland America Line",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://www.rwsglobal.com/auditions-gigs/musicians/rolling-stone-band",
+   "summary": "RWS arma bandas de 5 integrantes de rock, pop y R&B para el Rolling Stone Lounge de Holland America, con ensayos pagos en Nueva York y contratos de 6 meses. Ya hicieron audiciones en Buenos Aires para este proyecto.",
+   "action": "Mandar postulación online con videos en vivo de la banda y preguntar si toman bandas armadas.",
+   "score": 6,
+   "foundAt": "2026-12-08",
+   "source": "rwsglobal.com"
   }
  ]
 }
