@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T10:50:30Z",
+ "actualizado": "2026-12-14T13:50:20Z",
  "items": [
   {
    "id": "ew-party-bands-4-5-6",
@@ -42,6 +42,20 @@
    "score": 8,
    "foundAt": "2026-11-15",
    "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "bc-credenciamento-fcbc",
+   "title": "Credenciamiento de artistas en Balneário Camboriú",
+   "org": "Fundação Cultural de Balneário Camboriú",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "2027-04-02",
+   "url": "https://culturabc.com.br/wp-content/uploads/2026/02/1_Termo_de_Errata_Edital_003_2025_FCBC.pdf",
+   "summary": "Registro abierto de prestadores artístico-culturales (incluye música en vivo) que la municipalidad usa para contratar directo en eventos como carnaval y festivales. No está claro si acepta grupos extranjeros sin CNPJ brasileño.",
+   "action": "Leer el edital 003/2025 en culturabc.com.br y confirmar si se puede inscribir una banda extranjera.",
+   "score": 4,
+   "foundAt": "2026-12-14",
+   "source": "culturabc.com.br"
   },
   {
    "id": "hotelga-2027",
