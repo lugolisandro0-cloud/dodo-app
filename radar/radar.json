@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:50:30Z",
+ "actualizado": "2026-12-19T01:50:26Z",
  "items": [
   {
    "id": "ew-party-bands-4-5-6",
@@ -252,6 +252,20 @@
    "score": 6,
    "foundAt": "2026-12-08",
    "source": "rwsglobal.com"
+  },
+  {
+   "id": "carnival-uk-musicos-feb27",
+   "title": "Carnival UK (P&O / Cunard): audiciones online de músicos, febrero 2027",
+   "org": "Carnival UK",
+   "kind": "crucero",
+   "country": "Reino Unido (online)",
+   "deadline": "",
+   "url": "https://www.jobtrain.co.uk/carnival/Job/JobDetail?JobId=8182",
+   "summary": "P&O Cruises y Cunard hacen audiciones online los días 8, 10 y 11 de febrero de 2027 para sus bandas a bordo. Buscan músicos individuales que lean partitura e improvisen, más para bandas de show que para party bands.",
+   "action": "Que cada integrante que lea bien partitura mande su CV online con un showreel antes de las audiciones de febrero.",
+   "score": 4,
+   "foundAt": "2026-12-18",
+   "source": "jobtrain.co.uk"
   }
  ]
 }
