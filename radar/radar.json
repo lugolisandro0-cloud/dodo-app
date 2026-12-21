@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:50:08Z",
+ "actualizado": "2026-12-21T19:50:20Z",
  "items": [
   {
    "id": "ew-party-bands-4-5-6",
@@ -28,6 +28,20 @@
    "score": 7,
    "foundAt": "2026-11-15",
    "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "princess-house-band-mar27",
+   "title": "Princess Cruises: audiciones remotas para house band, marzo 2027",
+   "org": "Princess Cruises",
+   "kind": "crucero",
+   "country": "Internacional (online)",
+   "deadline": "2027-02-01",
+   "url": "https://www.princesscruisesentertainment.com/auditions/636",
+   "summary": "Audiciones por internet del 1 al 5 de marzo de 2027 para puestos de la banda estable de a bordo, entre ellos batería, bajo, guitarra y piano. Contratan músicos individuales, no bandas armadas.",
+   "action": "Si a algún integrante le interesa ir por su cuenta, que se preinscriba en la web de Princess antes del 1 de febrero.",
+   "score": 4,
+   "foundAt": "2026-12-21",
+   "source": "princesscruisesentertainment.com"
   },
   {
    "id": "ew-luxury-party-bands",
@@ -266,6 +280,20 @@
    "score": 4,
    "foundAt": "2026-12-18",
    "source": "jobtrain.co.uk"
+  },
+  {
+   "id": "playa-union-verano-2027",
+   "title": "Músicos para los escenarios de Playa Unión, verano 2026-2027",
+   "org": "Municipalidad de Rawson (Chubut)",
+   "kind": "festival",
+   "country": "Argentina",
+   "deadline": "",
+   "url": "https://cholilaonline.ar/2026/12/convocatoria-de-musicos-en-playa-union-verano-2026-2027.html",
+   "summary": "El municipio de Rawson convoca a artistas de cualquier género para tocar en la temporada de Playa Unión. La nota no aclara fecha de cierre, cachet ni si cubren el viaje.",
+   "action": "Preguntar a Cultura de Rawson si aceptan bandas de Buenos Aires y si pagan cachet y traslado; si cierra, completar el formulario web.",
+   "score": 4,
+   "foundAt": "2026-12-21",
+   "source": "cholilaonline.ar"
   }
  ]
 }
