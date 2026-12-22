@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T13:50:20Z",
+ "actualizado": "2026-12-22T16:50:21Z",
  "items": [
   {
    "id": "ew-party-bands-4-5-6",
@@ -336,6 +336,20 @@
    "score": 6,
    "foundAt": "2026-12-22",
    "source": "artistsprovider.com"
+  },
+  {
+   "id": "in-entertainment-party-bands",
+   "title": "IN Entertainment busca party bands ya armadas de 4 y 5",
+   "org": "IN Entertainment",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://stagelync.com/pro/jobs-and-auditions/p-seeking-professional-already-established-party-bands",
+   "summary": "Agencia que busca party bands profesionales ya formadas, de 4 y 5 integrantes, para contratos en cruceros. El aviso es de enero de 2026 (convocatoria 2026) y no lo pudimos abrir, así que hay que confirmar que siga activo.",
+   "action": "Mandar el material promocional por el mail que figura en el aviso y preguntar si están tomando bandas para 2027.",
+   "score": 6,
+   "foundAt": "2026-12-22",
+   "source": "stagelync.com"
   }
  ]
 }
