@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-22T19:50:15Z",
+ "actualizado": "2026-12-22T22:50:37Z",
  "items": [
+  {
+   "id": "playa-union-verano-2027",
+   "title": "Músicos para los escenarios de Playa Unión, verano 2026-2027",
+   "org": "Municipalidad de Rawson (Chubut)",
+   "kind": "festival",
+   "country": "Argentina",
+   "deadline": "2026-12-19",
+   "url": "https://www.elchubut.com.ar/rawson/2026-11-21-22-45-0-abren-convocatoria-a-artistas-para-los-espectaculos-de-verano-en-playa-union",
+   "summary": "La inscripción del municipio de Rawson cerró el 19 de diciembre, según la prensa local. Además estaba dirigida a artistas de Chubut, con prioridad para los de Rawson.",
+   "action": "No hace falta hacer nada: ya cerró y era para artistas de la provincia.",
+   "score": 2,
+   "foundAt": "2026-12-21",
+   "source": "elchubut.com.ar"
+  },
   {
    "id": "ew-party-bands-4-5-6",
    "title": "Party bands de 4, 5 y 6 integrantes para cruceros",
@@ -13,6 +27,20 @@
    "action": "Crear el perfil de la banda en Entertainers Worldwide y postular con video, lista de temas y fotos.",
    "score": 9,
    "foundAt": "2026-11-15",
+   "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "ew-hoteles-cruceros-ene27",
+   "title": "Bandas y músicos para hoteles y cruceros",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-01-11",
+   "url": "https://www.entertainersworldwidejobs.com/singer-jobs/musician-band-singer-dancer-speciality-want-cruise-78258",
+   "summary": "Una agencia busca bandas, músicos y otros artistas para contratos en hoteles y cruceros, con postulación online abierta a todo el mundo. No pudimos abrir el aviso: un listado muestra cierre el 11 de enero, pero otra copia muestra uno ya vencido en octubre, y no se ve qué formato de banda piden.",
+   "action": "Entrar con la cuenta de Entertainers Worldwide, confirmar que siga abierto y postular con video, repertorio y fotos antes del 11 de enero.",
+   "score": 6,
+   "foundAt": "2026-12-22",
    "source": "entertainersworldwidejobs.com"
   },
   {
@@ -294,20 +322,6 @@
    "score": 4,
    "foundAt": "2026-12-18",
    "source": "jobtrain.co.uk"
-  },
-  {
-   "id": "playa-union-verano-2027",
-   "title": "Músicos para los escenarios de Playa Unión, verano 2026-2027",
-   "org": "Municipalidad de Rawson (Chubut)",
-   "kind": "festival",
-   "country": "Argentina",
-   "deadline": "",
-   "url": "https://cholilaonline.ar/2026/12/convocatoria-de-musicos-en-playa-union-verano-2026-2027.html",
-   "summary": "El municipio de Rawson convoca a artistas de cualquier género para tocar en la temporada de Playa Unión. La nota no aclara fecha de cierre, cachet ni si cubren el viaje.",
-   "action": "Preguntar a Cultura de Rawson si aceptan bandas de Buenos Aires y si pagan cachet y traslado; si cierra, completar el formulario web.",
-   "score": 4,
-   "foundAt": "2026-12-21",
-   "source": "cholilaonline.ar"
   },
   {
    "id": "ew-royal-caribbean-bandas",
