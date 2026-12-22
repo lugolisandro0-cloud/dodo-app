@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T22:50:18Z",
+ "actualizado": "2026-12-22T01:50:26Z",
  "items": [
   {
    "id": "ew-party-bands-4-5-6",
@@ -294,6 +294,20 @@
    "score": 4,
    "foundAt": "2026-12-21",
    "source": "cholilaonline.ar"
+  },
+  {
+   "id": "ew-royal-caribbean-bandas",
+   "title": "Bandas para barcos de Royal Caribbean",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://www.entertainersworldwidejobs.com/live-band-jobs/bands-required-royal-caribbean-cruises-67946",
+   "summary": "Aviso para bandas en barcos de Royal Caribbean. No pudimos abrirlo: las fechas de cierre que aparecen en los buscadores se contradicen (una ya vencida, otras a principios de 2027) y no se ve qué formato o estilo piden.",
+   "action": "Entrar al aviso con la cuenta de Entertainers Worldwide, confirmar que siga abierto y qué formato piden, y postular con video y repertorio.",
+   "score": 6,
+   "foundAt": "2026-12-21",
+   "source": "entertainersworldwidejobs.com"
   }
  ]
 }
