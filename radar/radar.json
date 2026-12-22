@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T10:50:41Z",
+ "actualizado": "2026-12-22T13:50:20Z",
  "items": [
   {
    "id": "ew-party-bands-4-5-6",
@@ -23,7 +23,7 @@
    "country": "Internacional",
    "deadline": "2027-01-13",
    "url": "https://www.entertainersworldwidejobs.com/live-band-jobs/cruise-ship",
-   "summary": "Listado de 51 avisos de bandas en vivo para cruceros; el que más tarde cierra, cierra el 13/01/2027.",
+   "summary": "Listado con decenas de avisos de bandas en vivo para cruceros, que se va renovando. Cada aviso tiene su propio cierre: varios vencen en la primera quincena de enero de 2027.",
    "action": "Revisar el listado y postular a los que piden bandas de 4 a 6 integrantes.",
    "score": 7,
    "foundAt": "2026-11-15",
@@ -84,6 +84,20 @@
    "score": 4,
    "foundAt": "2026-11-23",
    "source": "mercado.com.ar"
+  },
+  {
+   "id": "ew-bandas-cuartetos-sep27",
+   "title": "Músicos, bandas, dúos, tríos y cuartetos para contrato en crucero",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-09-28",
+   "url": "https://www.entertainersworldwidejobs.com/musician-jobs/cruise-ship",
+   "summary": "Aviso publicado en septiembre de 2026, con postulación online y abierto a miembros de todo el mundo. Lo vimos en el buscador pero no pudimos abrirlo: no se ve qué estilo piden ni si toman bandas de 5.",
+   "action": "Buscar el aviso en el listado con la cuenta de Entertainers Worldwide, confirmar formato y estilo, y postular con video y repertorio.",
+   "score": 6,
+   "foundAt": "2026-12-22",
+   "source": "entertainersworldwidejobs.com"
   },
   {
    "id": "rws-prescreen-ba",
