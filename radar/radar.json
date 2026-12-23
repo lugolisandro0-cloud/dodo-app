@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T04:50:47Z",
+ "actualizado": "2026-12-23T07:50:57Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -86,6 +86,20 @@
    "source": "entertainersworldwidejobs.com"
   },
   {
+   "id": "ew-royal-caribbean-bandas",
+   "title": "Bandas para cruceros (aviso general, cierra 4/2/2027)",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-02-04",
+   "url": "https://www.entertainersworldwidejobs.com/live-band-jobs/bands-required-cruises-67946",
+   "summary": "Aviso general de bandas para cruceros, abierto a todo el mundo y con postulación online. Según el buscador recibe material hasta el 4 de febrero de 2027; la versión anterior, que nombraba a Royal Caribbean, ya venció. No se ve qué formato o estilo piden.",
+   "action": "Entrar con la cuenta de Entertainers Worldwide, confirmar qué formato piden y postular con video y repertorio antes del 4 de febrero.",
+   "score": 6,
+   "foundAt": "2026-12-21",
+   "source": "entertainersworldwidejobs.com"
+  },
+  {
    "id": "bc-credenciamento-fcbc",
    "title": "Credenciamiento de artistas en Balneário Camboriú",
    "org": "Fundação Cultural de Balneário Camboriú",
@@ -112,6 +126,20 @@
    "score": 3,
    "foundAt": "2026-12-22",
    "source": "visitesaopaulo.com"
+  },
+  {
+   "id": "ew-bandas-cruceros-hoteles-jun27",
+   "title": "Bandas, dúos y músicos para cruceros, hoteles y restaurantes",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-06-24",
+   "url": "https://www.entertainersworldwidejobs.com/cover-band-jobs/cruise-ship",
+   "summary": "Aviso abierto a todo el mundo para trabajar en cruceros, hoteles y restaurantes, con postulación online. Lo vimos en el buscador sin poder abrirlo: hay copias viejas ya vencidas y no se ve qué formato de banda piden.",
+   "action": "Buscar en el listado la versión que cierra el 24 de junio de 2027, confirmar formato y postular con video, fotos y repertorio.",
+   "score": 6,
+   "foundAt": "2026-12-23",
+   "source": "entertainersworldwidejobs.com"
   },
   {
    "id": "hotelga-2027",
@@ -153,6 +181,20 @@
    "action": "Buscar el aviso en el listado con la cuenta de Entertainers Worldwide, confirmar formato y estilo, y postular con video y repertorio.",
    "score": 6,
    "foundAt": "2026-12-22",
+   "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "ew-agencia-bandas-sep27",
+   "title": "Agencia de entretenimiento busca bandas, cantantes y músicos para cruceros",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-09-30",
+   "url": "https://www.entertainersworldwidejobs.com/live-band-jobs/singers-musicians-bands-required-cruise-61240",
+   "summary": "Una agencia suma artistas para cruceros, bandas incluidas, con postulación online abierta a todo el mundo. Lo vimos en el buscador sin poder abrirlo; no detalla estilo ni cantidad de integrantes.",
+   "action": "Postular con la cuenta de Entertainers Worldwide y preguntar si toman bandas de 4 o 5 de pop/funk.",
+   "score": 5,
+   "foundAt": "2026-12-23",
    "source": "entertainersworldwidejobs.com"
   },
   {
@@ -350,20 +392,6 @@
    "score": 4,
    "foundAt": "2026-12-18",
    "source": "jobtrain.co.uk"
-  },
-  {
-   "id": "ew-royal-caribbean-bandas",
-   "title": "Bandas para barcos de Royal Caribbean",
-   "org": "Entertainers Worldwide (agencia, solo miembros)",
-   "kind": "crucero",
-   "country": "Internacional",
-   "deadline": "",
-   "url": "https://www.entertainersworldwidejobs.com/live-band-jobs/bands-required-royal-caribbean-cruises-67946",
-   "summary": "Aviso para bandas en barcos de Royal Caribbean. No pudimos abrirlo: las fechas de cierre que aparecen en los buscadores se contradicen (una ya vencida, otras a principios de 2027) y no se ve qué formato o estilo piden.",
-   "action": "Entrar al aviso con la cuenta de Entertainers Worldwide, confirmar que siga abierto y qué formato piden, y postular con video y repertorio.",
-   "score": 6,
-   "foundAt": "2026-12-21",
-   "source": "entertainersworldwidejobs.com"
   },
   {
    "id": "artists-provider-bandas",
