@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T13:50:23Z",
+ "actualizado": "2026-12-23T16:50:45Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -23,7 +23,7 @@
    "country": "Internacional",
    "deadline": "2027-01-04",
    "url": "https://www.entertainersworldwidejobs.com/cover-band-jobs/cruise-ship",
-   "summary": "Aviso abierto a bandas de todo el mundo, con postulación online. Encaja justo con el formato de DODO.",
+   "summary": "Aviso abierto a bandas de todo el mundo, con postulación online. Encaja justo con el formato de DODO. En otro listado del mismo sitio aparece un aviso igual que cierra el 7 de enero; tomamos la fecha más temprana por las dudas.",
    "action": "Crear el perfil de la banda en Entertainers Worldwide y postular con video, lista de temas y fotos.",
    "score": 9,
    "foundAt": "2026-11-15",
@@ -490,6 +490,34 @@
    "score": 6,
    "foundAt": "2026-12-23",
    "source": "bluetidemusic.com"
+  },
+  {
+   "id": "phu-quoc-sunset-town-banda",
+   "title": "Banda de 4 o 5 para Sunset Town (Phu Quoc, Vietnam)",
+   "org": "Agencia de talentos (vía StageLync, no se ve el nombre)",
+   "kind": "hotel",
+   "country": "Vietnam",
+   "deadline": "",
+   "url": "https://stagelync.com/pro/jobs-and-auditions/p-looking-for-a-4-or-5-piece-band-dance-audition-casting",
+   "summary": "Aviso del 9 de diciembre de 2026: buscan un cuarteto o quinteto profesional para la temporada 2026-2027, con 3 a 5 sets cortos por día, mínimo 6 meses y alojamiento y comidas. Lo vimos en el buscador sin poder abrirlo: faltan confirmar link exacto, pago, estilo, pasajes y fecha de cierre.",
+   "action": "Buscar en StageLync el aviso de Phu Quoc, confirmar pago, pasajes y visa, y postular pronto con video en vivo y repertorio.",
+   "score": 7,
+   "foundAt": "2026-12-23",
+   "source": "stagelync.com"
+  },
+  {
+   "id": "rising-stars-pop-band-corea",
+   "title": "Pop band de 5 para hotel 5 estrellas en Corea del Sur",
+   "org": "Rising Stars Entertainment",
+   "kind": "hotel",
+   "country": "Corea del Sur",
+   "deadline": "",
+   "url": "https://www.risingstars.com.ua/castings/music-band-5-korea-hotel-jobs.php",
+   "summary": "Contrato del 1 de diciembre de 2026 al 28 de febrero de 2027, con posible extensión, a USD 15.000 por mes para toda la banda más vuelos, visa, alojamiento y comidas. Piden teclado, batería, guitarra y dos voces (un hombre y una mujer); como ya empezó, sirve sobre todo para el próximo turno.",
+   "action": "Escribirle a Rising Stars para preguntar por el próximo turno desde marzo y si aceptan la formación de DODO, con bajo y una sola voz.",
+   "score": 5,
+   "foundAt": "2026-11-15",
+   "source": "risingstars.com.ua"
   }
  ]
 }
