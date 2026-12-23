@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:50:33Z",
+ "actualizado": "2026-12-23T22:50:43Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -436,20 +436,6 @@
    "source": "artistsprovider.com"
   },
   {
-   "id": "in-entertainment-party-bands",
-   "title": "IN Entertainment busca party bands ya armadas de 4 y 5",
-   "org": "IN Entertainment",
-   "kind": "crucero",
-   "country": "Internacional",
-   "deadline": "",
-   "url": "https://stagelync.com/pro/jobs-and-auditions/p-seeking-professional-already-established-party-bands",
-   "summary": "Agencia que busca party bands profesionales ya formadas, de 4 y 5 integrantes, para contratos en cruceros. El aviso es de enero de 2026 (convocatoria 2026) y no lo pudimos abrir, así que hay que confirmar que siga activo.",
-   "action": "Mandar el material promocional por el mail que figura en el aviso y preguntar si están tomando bandas para 2027.",
-   "score": 6,
-   "foundAt": "2026-12-22",
-   "source": "stagelync.com"
-  },
-  {
    "id": "rcg-spanish-band",
    "title": "Royal Caribbean busca Spanish Band (músicos y líder)",
    "org": "Royal Caribbean Group",
@@ -457,7 +443,7 @@
    "country": "Internacional",
    "deadline": "",
    "url": "https://www.allcruisejobs.com/i44197/spanish-band-lead/",
-   "summary": "Royal Caribbean Group publicó en agosto y noviembre de 2026 puestos de músico y líder para su Spanish Band. Piden experiencia previa en cruceros, hoteles o lounges y no aclaran formato ni cierre, así que hay que confirmar que siga abierto.",
+   "summary": "Royal Caribbean Group volvió a publicar el 12 de diciembre de 2026 los puestos de músico y líder para su Spanish Band. Piden experiencia previa en cruceros, hoteles o lounges y no aclaran formato ni fecha de cierre.",
    "action": "Postular cada integrante con el botón Apply (líder y músicos), mencionando que llegan como banda armada hispanohablante con repertorio latino y pop.",
    "score": 6,
    "foundAt": "2026-11-15",
@@ -532,6 +518,34 @@
    "score": 5,
    "foundAt": "2026-11-15",
    "source": "risingstars.com.ua"
+  },
+  {
+   "id": "lime-party-bands-ba",
+   "title": "Lime Entertainment: party bands para cruceros, con audición en Buenos Aires",
+   "org": "Lime Entertainment",
+   "kind": "crucero",
+   "country": "Argentina / Internacional",
+   "deadline": "",
+   "url": "https://lime.inc/performers/auditions/",
+   "summary": "Agencia que coloca party bands en cruceros y anuncia una audición de músicos en Buenos Aires para noviembre de 2027; la de Montevideo figuraba para el 26 de noviembre de 2026. Mientras tanto reciben videos por internet; piden repertorio amplio y, en bandas de 4, al menos dos personas que canten. Lo vimos en el buscador sin poder abrir la página.",
+   "action": "Postular en su web con un video en vivo y la lista de temas, mostrar una segunda voz y preguntar por la audición de Buenos Aires y si cobran comisión.",
+   "score": 8,
+   "foundAt": "2026-12-23",
+   "source": "lime.inc"
+  },
+  {
+   "id": "stagelync-cuarteto-mar-jun27",
+   "title": "Banda de 4 con cantante mujer, contrato de 3 meses (24/3 al 25/6/2027)",
+   "org": "Agencia de contratación (vía StageLync, no se ve el nombre)",
+   "kind": "otro",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://stagelync.com/pro/jobs-and-auditions/jobs-and-auditions-for-singers-and-vocalists",
+   "summary": "Aviso pago del 6 de noviembre de 2026 para un cuarteto con voz femenina, del 24 de marzo al 25 de junio de 2027. Prefieren bandas que ya estén en Europa y no se ve el lugar ni la fecha de cierre; lo vimos en el buscador sin poder abrirlo.",
+   "action": "Solo si pueden ir con una cantante: buscar el aviso en el listado de StageLync y preguntar si toman una banda argentina y quién paga los pasajes.",
+   "score": 4,
+   "foundAt": "2026-12-23",
+   "source": "stagelync.com"
   }
  ]
 }
