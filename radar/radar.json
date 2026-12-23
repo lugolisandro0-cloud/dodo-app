@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T16:50:45Z",
+ "actualizado": "2026-12-23T19:50:33Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -112,6 +112,20 @@
    "score": 4,
    "foundAt": "2026-12-14",
    "source": "culturabc.com.br"
+  },
+  {
+   "id": "ew-artistas-cruceros-may27",
+   "title": "Músicos, bandas y otros artistas para cruceros (cierra 10/5/2027)",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-05-10",
+   "url": "https://www.entertainersworldwidejobs.com/jam-band-jobs/cruise-ship",
+   "summary": "Aviso general que incluye bandas, abierto a miembros de todo el mundo, con postulación online desde el 3 de noviembre de 2026. Lo vimos en el buscador sin poder abrirlo: no se ve qué formato ni estilo piden.",
+   "action": "Buscar en el listado el aviso que cierra el 10 de mayo de 2027, confirmar si toman bandas de 4 o 5 y postular con video, fotos y repertorio.",
+   "score": 5,
+   "foundAt": "2026-12-23",
+   "source": "entertainersworldwidejobs.com"
   },
   {
    "id": "celebra-show-2027",
