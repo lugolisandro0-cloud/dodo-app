@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:50:37Z",
+ "actualizado": "2026-12-23T01:50:27Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -98,6 +98,20 @@
    "score": 4,
    "foundAt": "2026-12-14",
    "source": "culturabc.com.br"
+  },
+  {
+   "id": "celebra-show-2027",
+   "title": "Celebra Show 2027: feria de fiestas y eventos en San Pablo",
+   "org": "ABCasa",
+   "kind": "otro",
+   "country": "Brasil",
+   "deadline": "2027-05-30",
+   "url": "https://visitesaopaulo.com/evento/celebra-show-2027/",
+   "summary": "Feria de negocios para empresas y profesionales de fiestas y eventos, anunciada del 30 de mayo al 2 de junio de 2027 en San Pablo. Apunta más a decoración y proveedores que a música, así que sirve sobre todo para hacer contactos; la fecha sale de calendarios de eventos y falta confirmarla con la organización.",
+   "action": "Confirmar fecha y acreditación con ABCasa, y evaluar si conviene ir como visitantes a conocer organizadores de fiestas.",
+   "score": 3,
+   "foundAt": "2026-12-22",
+   "source": "visitesaopaulo.com"
   },
   {
    "id": "hotelga-2027",
