@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T01:50:27Z",
+ "actualizado": "2026-12-23T04:50:47Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -128,6 +128,20 @@
    "source": "mercado.com.ar"
   },
   {
+   "id": "ew-house-bands-4-5",
+   "title": "House bands de 4 a 5 integrantes para cruceros",
+   "org": "Entertainers Worldwide (booker solo miembros)",
+   "kind": "crucero",
+   "country": "Worldwide",
+   "deadline": "2027-09-18",
+   "url": "https://www.entertainersworldwidejobs.com/singer-jobs/musicians-bands-guitar-singer-djs-required-cruises-68326",
+   "summary": "Un booker de cruceros pide house bands de 4 a 5 integrantes (además de solistas y DJs), con postulación online abierta a cualquier país hasta septiembre de 2027.",
+   "action": "Postular el perfil de DODO como house band de 5 (o 4 sin teclado) con video en vivo y repertorio.",
+   "score": 7,
+   "foundAt": "2026-11-15",
+   "source": "entertainersworldwidejobs.com"
+  },
+  {
    "id": "ew-bandas-cuartetos-sep27",
    "title": "Músicos, bandas, dúos, tríos y cuartetos para contrato en crucero",
    "org": "Entertainers Worldwide (agencia, solo miembros)",
@@ -233,9 +247,9 @@
    "country": "Internacional (Reino Unido)",
    "deadline": "",
    "url": "https://stagelync.com/pro/jobs-and-auditions/p-recruiting-now-cruise-ship-musicians-worldwide",
-   "summary": "Agencia británica con más de 25 años en entretenimiento de cruceros que arma su roster de bandas party/cover de 4 a 6 integrantes para líneas de EE.UU. y Europa. El aviso es de enero de 2026, así que conviene confirmar que siga abierto.",
-   "action": "Mandar el EPK con videos en vivo y repertorio por StageLync y preguntar si siguen sumando bandas para 2027.",
-   "score": 6,
+   "summary": "Agencia británica con más de 25 años en cruceros que buscaba bandas party/cover de 4 a 6 integrantes de cualquier país. El aviso de enero de 2026 ya figura vencido en StageLync, pero sirve como contacto para 2027.",
+   "action": "Escribirle directo a la agencia con video en vivo, repertorio y disponibilidad, y preguntar si toman bandas para 2027.",
+   "score": 4,
    "foundAt": "2026-11-18",
    "source": "stagelync.com"
   },
@@ -378,6 +392,34 @@
    "score": 6,
    "foundAt": "2026-12-22",
    "source": "stagelync.com"
+  },
+  {
+   "id": "rcg-spanish-band",
+   "title": "Royal Caribbean busca Spanish Band (músicos y líder)",
+   "org": "Royal Caribbean Group",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://www.allcruisejobs.com/i44197/spanish-band-lead/",
+   "summary": "Royal Caribbean Group publicó en agosto y noviembre de 2026 puestos de músico y líder para su Spanish Band. Piden experiencia previa en cruceros, hoteles o lounges y no aclaran formato ni cierre, así que hay que confirmar que siga abierto.",
+   "action": "Postular cada integrante con el botón Apply (líder y músicos), mencionando que llegan como banda armada hispanohablante con repertorio latino y pop.",
+   "score": 6,
+   "foundAt": "2026-11-15",
+   "source": "allcruisejobs.com"
+  },
+  {
+   "id": "sonic-artistes-cruceros",
+   "title": "Sonic Artistes: postulación online para party bands de cruceros",
+   "org": "Sonic Artistes",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://sonicartistes.com/apply-now",
+   "summary": "Agencia británica que recluta músicos para cruceros y dice estar audicionando, con formulario online. No encontramos un aviso vigente para party bands y no aclara si toma bandas completas.",
+   "action": "Completar el formulario online y preguntar si toman bandas completas de Argentina.",
+   "score": 4,
+   "foundAt": "2026-11-15",
+   "source": "sonicartistes.com"
   }
  ]
 }
