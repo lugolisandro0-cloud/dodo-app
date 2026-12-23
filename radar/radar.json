@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T07:50:57Z",
+ "actualizado": "2026-12-23T10:50:55Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -126,6 +126,20 @@
    "score": 3,
    "foundAt": "2026-12-22",
    "source": "visitesaopaulo.com"
+  },
+  {
+   "id": "ew-agencia-tierra-crucero-may27",
+   "title": "Músicos y bandas para contratos en tierra y en cruceros",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-05-30",
+   "url": "https://www.entertainersworldwidejobs.com/musician-jobs/musicians-bands-wanted-cruise-ship-57150",
+   "summary": "Una agencia recibe material de músicos y bandas de todo el mundo hasta el 30 de mayo de 2027, para cruceros y también lugares en tierra. Lo vimos en el buscador sin poder abrirlo; no se ve qué formato o estilo piden.",
+   "action": "Entrar con la cuenta de Entertainers Worldwide, confirmar si toman bandas de 4 o 5 y postular con video y repertorio.",
+   "score": 6,
+   "foundAt": "2026-12-23",
+   "source": "entertainersworldwidejobs.com"
   },
   {
    "id": "ew-bandas-cruceros-hoteles-jun27",
@@ -448,6 +462,34 @@
    "score": 4,
    "foundAt": "2026-11-15",
    "source": "sonicartistes.com"
+  },
+  {
+   "id": "mfc-party-band-4-5",
+   "title": "Party band de 4 a 5 integrantes para crucero (3500-4500)",
+   "org": "Musicians for Cruises (no se ve la agencia)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://www.musiciansforcruises.com/search/jobs_for_party_bands.html",
+   "summary": "Aviso que figura abierto a postulaciones, con un pago indicado de 3500 a 4500 (no aclara moneda ni si es por persona). Lo vimos en el buscador sin poder abrirlo: faltan confirmar agencia, duración del contrato y requisitos.",
+   "action": "Entrar al listado de party bands, abrir el aviso \"4-5 piece party band\", confirmar condiciones y si cobran por registrarse, y postular con video en vivo y repertorio.",
+   "score": 7,
+   "foundAt": "2026-12-23",
+   "source": "musiciansforcruises.com"
+  },
+  {
+   "id": "bluetide-cuarteto-party",
+   "title": "BlueTide Music: postulación online para cuartetos y sextetos",
+   "org": "BlueTide Music",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://bluetidemusic.com/apply-now/",
+   "summary": "Agencia de músicos para cruceros cuyo formulario acepta grupos armados, entre ellos cuarteto de voz, guitarra, bajo y batería, igual que DODO sin teclado. La información puede ser vieja y no hay un aviso con fecha, así que hay que confirmar que estén tomando bandas.",
+   "action": "Preparar un video de 5 a 6 minutos con fragmentos de 6 o 7 temas, dossier y CV en inglés, completar el formulario como grupo y preguntar qué comisión cobran.",
+   "score": 6,
+   "foundAt": "2026-12-23",
+   "source": "bluetidemusic.com"
   }
  ]
 }
