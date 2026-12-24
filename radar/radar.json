@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T07:50:27Z",
+ "actualizado": "2026-12-24T10:50:53Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -196,6 +196,20 @@
    "score": 6,
    "foundAt": "2026-12-23",
    "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "congreso-bodas-lat-2027",
+   "title": "Congreso de Bodas LAT 2027 (El Salvador)",
+   "org": "IADWP",
+   "kind": "otro",
+   "country": "El Salvador",
+   "deadline": "2027-07-12",
+   "url": "https://www.elsalvador.com/?p=1286330",
+   "summary": "Encuentro latinoamericano de bodas de destino, anunciado del 12 al 15 de julio de 2027, con más de 550 wedding planners, hoteles y proveedores. La fecha cargada es la de inicio; no encontramos costos ni cómo inscribirse, y queda lejos, así que sirve sobre todo para contactos.",
+   "action": "Consultar a la IADWP costos y opciones para proveedores o shows en vivo, y evaluar si se justifica el viaje.",
+   "score": 3,
+   "foundAt": "2026-12-24",
+   "source": "elsalvador.com"
   },
   {
    "id": "hotelga-2027",
