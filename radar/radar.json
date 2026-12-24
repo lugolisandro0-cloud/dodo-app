@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T19:50:59Z",
+ "actualizado": "2026-12-24T22:50:41Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -224,6 +224,20 @@
    "score": 3,
    "foundAt": "2026-12-24",
    "source": "elsalvador.com"
+  },
+  {
+   "id": "ew-agencia-bandas-jul27",
+   "title": "Cantantes, músicos y bandas para cruceros (cierra 23/7/2027)",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-07-23",
+   "url": "https://www.entertainersworldwidejobs.com/cruise-ship-entertainment-jobs-and-auditions",
+   "summary": "Una agencia de entretenimiento recibe postulaciones online de bandas y músicos de todo el mundo, del 15 de septiembre de 2026 al 23 de julio de 2027. Lo vimos en el buscador sin poder abrirlo: no se ve qué formato ni estilo piden, y el link lleva al listado general.",
+   "action": "Buscar en el listado el aviso que cierra el 23 de julio de 2027, confirmar si toman bandas de 4 o 5 y postular con video, fotos y repertorio.",
+   "score": 5,
+   "foundAt": "2026-12-24",
+   "source": "entertainersworldwidejobs.com"
   },
   {
    "id": "hotelga-2027",
