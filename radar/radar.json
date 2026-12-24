@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T13:50:38Z",
+ "actualizado": "2026-12-24T16:50:26Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -55,6 +55,20 @@
    "action": "Entrar con la cuenta de Entertainers Worldwide, confirmar que siga abierto y postular con video, repertorio y fotos antes del 11 de enero.",
    "score": 6,
    "foundAt": "2026-12-22",
+   "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "ew-latin-bands-ene27",
+   "title": "Bandas latinas para cruceros (cierra 11/1/2027)",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-01-11",
+   "url": "https://www.entertainersworldwidejobs.com/latin-band-jobs",
+   "summary": "Buscan bandas latinas de mucha energía para cruceros, con repertorio de reggaetón, salsa y bachata; figura una comisión del 10%. Lo vimos en el buscador sin poder abrirlo: no se ve cuántos integrantes piden, y a DODO le sirve solo si arma un set latino.",
+   "action": "Si pueden armar un set latino, entrar con la cuenta de Entertainers Worldwide, confirmar formato y comisión, y postular con video y repertorio antes del 11 de enero.",
+   "score": 5,
+   "foundAt": "2026-12-24",
    "source": "entertainersworldwidejobs.com"
   },
   {
