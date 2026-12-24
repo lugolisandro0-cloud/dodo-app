@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T01:50:55Z",
+ "actualizado": "2026-12-24T04:50:24Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -70,6 +70,20 @@
    "score": 7,
    "foundAt": "2026-11-15",
    "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "stagelync-cuarteto-mar-jun27",
+   "title": "Banda de 4 para resort 5 estrellas en Chipre (fines de marzo a fines de junio 2027)",
+   "org": "Agencia de contratación (vía StageLync, no se ve el nombre)",
+   "kind": "hotel",
+   "country": "Chipre",
+   "deadline": "2027-01-16",
+   "url": "https://stagelync.com/pro/jobs-and-auditions/jobs-and-auditions-for-singers-and-vocalists",
+   "summary": "Residencia de 3 meses para un cuarteto de repertorio pop. Prefieren bandas con base en Europa. Entertainers Worldwide publica cierre el 16/1/2027; parece ser el mismo trabajo que vimos en StageLync, que pedía voz femenina (del 24/3 al 25/6). No pudimos abrir los avisos para confirmarlo.",
+   "action": "Solo si pueden ir con una cantante: postular online antes del 16/1 y preguntar si toman una banda argentina y quién paga los pasajes.",
+   "score": 4,
+   "foundAt": "2026-12-23",
+   "source": "stagelync.com"
   },
   {
    "id": "princess-house-band-mar27",
@@ -548,20 +562,6 @@
    "source": "lime.inc"
   },
   {
-   "id": "stagelync-cuarteto-mar-jun27",
-   "title": "Banda de 4 con cantante mujer, contrato de 3 meses (24/3 al 25/6/2027)",
-   "org": "Agencia de contratación (vía StageLync, no se ve el nombre)",
-   "kind": "otro",
-   "country": "Internacional",
-   "deadline": "",
-   "url": "https://stagelync.com/pro/jobs-and-auditions/jobs-and-auditions-for-singers-and-vocalists",
-   "summary": "Aviso pago del 6 de noviembre de 2026 para un cuarteto con voz femenina, del 24 de marzo al 25 de junio de 2027. Prefieren bandas que ya estén en Europa y no se ve el lugar ni la fecha de cierre; lo vimos en el buscador sin poder abrirlo.",
-   "action": "Solo si pueden ir con una cantante: buscar el aviso en el listado de StageLync y preguntar si toman una banda argentina y quién paga los pasajes.",
-   "score": 4,
-   "foundAt": "2026-12-23",
-   "source": "stagelync.com"
-  },
-  {
    "id": "mercedes-anfiteatro-verano-2027",
    "title": "Anfiteatro Municipal de Mercedes: fechas para el verano 2027",
    "org": "Dirección de Cultura de Mercedes (Buenos Aires)",
@@ -574,6 +574,20 @@
    "score": 4,
    "foundAt": "2026-12-23",
    "source": "datoposta.com"
+  },
+  {
+   "id": "braganca-paulista-credenciamento-2027",
+   "title": "Credenciamiento musical en Bragança Paulista (Festival de Verão 2027)",
+   "org": "Prefeitura de Bragança Paulista (San Pablo)",
+   "kind": "festival",
+   "country": "Brasil",
+   "deadline": "",
+   "url": "https://www.atibaia.com.br/noticia/prefeitura-de-braganca-paulista-abre-credenciamento-musical-para-o-festival-de-verao-2027",
+   "summary": "Edital 44/2026 para sumar músicos y bandas a la programación municipal, con cachet por show. La primera lista cerró el 22/12/2026, pero la inscripción sigue abierta 12 meses y los nuevos entran al final de la fila. Falta confirmar si aceptan bandas extranjeras y qué estilos piden.",
+   "action": "Leer el edital 44/2026 en el sitio de la prefeitura y confirmar si puede anotarse una banda argentina o si hace falta un representante en Brasil.",
+   "score": 3,
+   "foundAt": "2026-12-24",
+   "source": "atibaia.com.br"
   }
  ]
 }
