@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:50:43Z",
+ "actualizado": "2026-12-24T01:50:55Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -28,6 +28,20 @@
    "score": 9,
    "foundAt": "2026-11-15",
    "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "esquel-eventos-verano-2027",
+   "title": "Artistas para los eventos de verano 2027 en Esquel",
+   "org": "Subsecretaría de Cultura de Esquel (Chubut)",
+   "kind": "evento",
+   "country": "Argentina",
+   "deadline": "2027-01-10",
+   "url": "https://www.eqsnotas.com/cultura/-esquel-convoca-artistas-eventos-verano-2027_a6b29a6eabb0dae32c22baec3",
+   "summary": "Suman artistas a la programación municipal del verano, con inscripción del 21 de diciembre al 10 de enero. No se ve si pagan cachet o traslados ni si aceptan bandas de afuera; lo vimos en el buscador sin poder abrir la nota.",
+   "action": "Preguntar a la Subsecretaría de Cultura si toman bandas de Buenos Aires y quién cubre el viaje; el formulario está en sus redes.",
+   "score": 3,
+   "foundAt": "2026-12-23",
+   "source": "eqsnotas.com"
   },
   {
    "id": "ew-hoteles-cruceros-ene27",
@@ -79,7 +93,7 @@
    "country": "Internacional",
    "deadline": "2027-02-02",
    "url": "https://www.entertainersworldwidejobs.com/function-party-band-jobs/cruise-ship",
-   "summary": "Buscan party bands de 4 y 6 integrantes, dúos y pianistas. Postulación online abierta a todo el mundo.",
+   "summary": "Buscan party bands de 4 y 6 integrantes, dúos y pianistas. Postulación online abierta a todo el mundo. Ojo: otra copia del aviso en el buscador muestra cierre el 13 de enero, así que conviene no esperar a febrero.",
    "action": "Postular con el mismo paquete de promo; si postulan a las dos, aclarar que son 5 y que el teclado es opcional.",
    "score": 8,
    "foundAt": "2026-11-15",
@@ -546,6 +560,20 @@
    "score": 4,
    "foundAt": "2026-12-23",
    "source": "stagelync.com"
+  },
+  {
+   "id": "mercedes-anfiteatro-verano-2027",
+   "title": "Anfiteatro Municipal de Mercedes: fechas para el verano 2027",
+   "org": "Dirección de Cultura de Mercedes (Buenos Aires)",
+   "kind": "evento",
+   "country": "Argentina",
+   "deadline": "",
+   "url": "https://www.datoposta.com/el-anfiteatro-municipal-de-mercedes-abrio-la-convocatoria-para-la-agenda-de-verano-2027/",
+   "summary": "Reciben propuestas de bandas, solistas y compañías para tocar al aire libre en el verano. Son fechas autogestivas y no se informa cachet, requisitos ni fecha de cierre; lo vimos en el buscador sin poder abrir la nota.",
+   "action": "Escribir a direcciondeculturamercedes@gmail.com con la propuesta y preguntar fechas libres, costos y cómo se maneja la entrada.",
+   "score": 4,
+   "foundAt": "2026-12-23",
+   "source": "datoposta.com"
   }
  ]
 }
