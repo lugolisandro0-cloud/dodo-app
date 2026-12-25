@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T13:50:46Z",
+ "actualizado": "2026-12-25T16:50:32Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -728,6 +728,34 @@
    "score": 5,
    "foundAt": "2026-12-25",
    "source": "elobservador.com.uy"
+  },
+  {
+   "id": "bonito-ms-credenciamento-2027",
+   "title": "Credenciamiento cultural 2027 en Bonito (Mato Grosso do Sul)",
+   "org": "Prefeitura de Bonito",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "",
+   "url": "https://acritica.net/noticias/credenciamento-cultural-para-2027-esta-com-inscricoes-abertas-em-bonito/",
+   "summary": "Registro de artistas y bandas para shows pagos de la ciudad, con inscripción online gratis abierta durante todo 2027 y revisión mensual. Anotarse no garantiza contrato, y falta confirmar si aceptan bandas de afuera: un edital de 2022 pedía residir en Bonito. Lo vimos en el buscador sin poder abrir la nota.",
+   "action": "Leer el edital 2027 y confirmar residencia y CNPJ antes de preparar los papeles.",
+   "score": 3,
+   "foundAt": "2026-12-25",
+   "source": "acritica.net"
+  },
+  {
+   "id": "soto-bosque-la-barra",
+   "title": "Música en vivo en Soto Bosque (La Barra, Punta del Este)",
+   "org": "Soto Bosque",
+   "kind": "otro",
+   "country": "Uruguay",
+   "deadline": "",
+   "url": "https://noticias.perfil.com/noticias/costumbres/el-nuevo-circuito-top-de-punta-del-este.phtml",
+   "summary": "Lugar de La Barra con música en vivo y, según una nota de agosto de 2026, atardeceres diarios a principios de enero. No es una convocatoria abierta: es un contacto para ofrecerse, y el link es la nota de prensa. Falta confirmar la programación de este verano.",
+   "action": "Buscar el contacto del lugar en sus redes y ofrecer fechas de enero y febrero con video y repertorio.",
+   "score": 4,
+   "foundAt": "2026-12-25",
+   "source": "noticias.perfil.com"
   }
  ]
 }
