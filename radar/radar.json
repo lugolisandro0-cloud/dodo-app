@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T07:50:30Z",
+ "actualizado": "2026-12-25T10:50:50Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -307,6 +307,20 @@
    "action": "Postular con la cuenta de Entertainers Worldwide y preguntar si toman bandas de 4 o 5 de pop/funk.",
    "score": 5,
    "foundAt": "2026-12-23",
+   "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "ew-cover-bands-dic27",
+   "title": "Cover bands, dúos, tríos y cuartetos para cruceros (cierra 4/12/2027)",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-12-04",
+   "url": "https://www.entertainersworldwidejobs.com/live-band-jobs/cover-bands-duos-trios-quartets-needed-cruise-ship-66528",
+   "summary": "Aviso abierto a todo el mundo, con postulación online desde el 1 de diciembre de 2026. Lo vimos en el buscador sin poder abrirlo: hay una copia vieja que venció el 4/12/2026 y el link puede llevar a esa; tampoco se ve si toman bandas de 5.",
+   "action": "Buscar en Entertainers Worldwide la versión que cierra el 4 de diciembre de 2027, confirmar formato y postular con video y repertorio.",
+   "score": 6,
+   "foundAt": "2026-12-25",
    "source": "entertainersworldwidejobs.com"
   },
   {
@@ -686,6 +700,20 @@
    "score": 3,
    "foundAt": "2026-12-25",
    "source": "alertalicitacao.com.br"
+  },
+  {
+   "id": "pueblo-narakan-verano",
+   "title": "Música en vivo en Pueblo Narakan (Punta del Este)",
+   "org": "Pueblo Narakan",
+   "kind": "otro",
+   "country": "Uruguay",
+   "deadline": "",
+   "url": "https://www.elobservador.com.uy/cultura-y-espectaculos/placido-domingo-jorge-drexler-y-el-plan-la-mariposa-punta-del-este-se-prepara-un-verano-amplia-oferta-musical-n6067538",
+   "summary": "Espacio cultural con gastronomía que suma actividades este verano y programa tanto artistas conocidos como grupos de covers. No es una convocatoria abierta: es un contacto para ofrecerse, y el link es la nota de prensa donde aparece.",
+   "action": "Buscar el contacto del lugar en sus redes y ofrecer fechas de enero y febrero con video y repertorio.",
+   "score": 5,
+   "foundAt": "2026-12-25",
+   "source": "elobservador.com.uy"
   }
  ]
 }
