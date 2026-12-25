@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T04:50:59Z",
+ "actualizado": "2026-12-25T07:50:30Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -672,6 +672,20 @@
    "score": 3,
    "foundAt": "2026-12-25",
    "source": "bc.sc.gov.br"
+  },
+  {
+   "id": "sao-jose-do-cedro-credenciamento-121-2026",
+   "title": "Credenciamiento de artistas y bandas en São José do Cedro (Santa Catarina)",
+   "org": "Prefeitura de São José do Cedro",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "",
+   "url": "https://alertalicitacao.com.br/!licitacao/PNCP-83026781000110-1-000190-2026",
+   "summary": "El municipio arma un registro de solistas, dúos, bandas y DJs para sus eventos. El sitio que lo lista muestra el 31/12/2026 a las 8:00 como fecha de apertura; no pudimos leer el edital, así que falta confirmar el plazo y si aceptan bandas sin CNPJ brasileño.",
+   "action": "Buscar el edital PRI 121/2026 en el portal PNCP y confirmar plazo y requisitos antes de fin de año.",
+   "score": 3,
+   "foundAt": "2026-12-25",
+   "source": "alertalicitacao.com.br"
   }
  ]
 }
