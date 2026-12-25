@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:51:16Z",
+ "actualizado": "2026-12-25T04:50:59Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -658,6 +658,20 @@
    "score": 5,
    "foundAt": "2026-12-24",
    "source": "5entertain.com"
+  },
+  {
+   "id": "bc-sectur-credenciamento-004-2026",
+   "title": "Turismo de Balneário Camboriú: credenciamiento de artistas (edital 004/2026)",
+   "org": "Secretaria de Turismo de Balneário Camboriú",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "",
+   "url": "https://www.bc.sc.gov.br/arquivos/licitacao/PU7ZC5PZ.pdf",
+   "summary": "Registro de prestadores artístico-culturales que la Secretaría de Turismo contrata según lo que necesite; es aparte del que lleva la Fundação Cultural. No pudimos abrir el PDF: falta confirmar si la inscripción sigue abierta, hasta cuándo y si aceptan bandas sin CNPJ brasileño.",
+   "action": "Leer el edital y confirmar plazo y requisitos; si piden CNPJ, buscar un productor local que los represente.",
+   "score": 3,
+   "foundAt": "2026-12-25",
+   "source": "bc.sc.gov.br"
   }
  ]
 }
