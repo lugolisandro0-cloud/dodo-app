@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T16:50:32Z",
+ "actualizado": "2026-12-25T19:50:48Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -86,6 +86,20 @@
    "source": "entertainersworldwidejobs.com"
   },
   {
+   "id": "ew-luxury-party-bands",
+   "title": "Party bands para contratos en cruceros de lujo",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-01-13",
+   "url": "https://www.entertainersworldwidejobs.com/function-party-band-jobs/cruise-ship",
+   "summary": "Buscan party bands para cruceros de lujo, con un mínimo de 4 integrantes por grupo. Postulación online abierta a todo el mundo. Ojo: en el buscador hay copias con cierres distintos (13 de enero y 2 de febrero de 2027). Dejamos la fecha más temprana por las dudas.",
+   "action": "Postular antes del 13 de enero con el mismo paquete de promo; aclarar que son 5 y que el teclado es opcional.",
+   "score": 8,
+   "foundAt": "2026-11-15",
+   "source": "entertainersworldwidejobs.com"
+  },
+  {
    "id": "stagelync-cuarteto-mar-jun27",
    "title": "Banda de 4 para resort 5 estrellas en Chipre (fines de marzo a fines de junio 2027)",
    "org": "Agencia de contratación (vía StageLync, no se ve el nombre)",
@@ -126,20 +140,6 @@
    "score": 4,
    "foundAt": "2026-12-21",
    "source": "princesscruisesentertainment.com"
-  },
-  {
-   "id": "ew-luxury-party-bands",
-   "title": "Party bands para contratos en cruceros de lujo",
-   "org": "Entertainers Worldwide (agencia, solo miembros)",
-   "kind": "crucero",
-   "country": "Internacional",
-   "deadline": "2027-02-02",
-   "url": "https://www.entertainersworldwidejobs.com/function-party-band-jobs/cruise-ship",
-   "summary": "Buscan party bands de 4 y 6 integrantes, dúos y pianistas. Postulación online abierta a todo el mundo. Ojo: otra copia del aviso en el buscador muestra cierre el 13 de enero, así que conviene no esperar a febrero.",
-   "action": "Postular con el mismo paquete de promo; si postulan a las dos, aclarar que son 5 y que el teclado es opcional.",
-   "score": 8,
-   "foundAt": "2026-11-15",
-   "source": "entertainersworldwidejobs.com"
   },
   {
    "id": "ew-royal-caribbean-bandas",
