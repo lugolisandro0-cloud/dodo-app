@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T22:50:41Z",
+ "actualizado": "2026-12-25T01:51:16Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -97,6 +97,20 @@
    "action": "Solo si pueden ir con una cantante: postular online antes del 16/1 y preguntar si toman una banda argentina y quién paga los pasajes.",
    "score": 4,
    "foundAt": "2026-12-23",
+   "source": "stagelync.com"
+  },
+  {
+   "id": "stagelync-dance-bands-2027",
+   "title": "Dance bands de 5, 6 y 7 integrantes para cruceros, contratos 2027",
+   "org": "Agencia de entretenimiento (vía StageLync, no se ve el nombre)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-01-26",
+   "url": "https://stagelync.com/pro/jobs-and-auditions/p-2027-cruise-ship-contracts-for-high-energy-5-6-and-7-piece-dance-bands",
+   "summary": "Una agencia arma su plantel 2027 de bandas bailables de 5 a 7 integrantes para cruceros de primera línea y de lujo; piden mucha energía y un cantante fuerte. El 26/1/2027 es la fecha hasta la que figura vigente el aviso, no un cierre confirmado, y no queda claro si aceptan bandas de Sudamérica. Lo vimos en el buscador, sin poder abrir la página.",
+   "action": "Postular como quinteto (con teclado) desde StageLync, que puede pedir cuenta paga, y preguntar si toman bandas de Argentina.",
+   "score": 7,
+   "foundAt": "2026-12-24",
    "source": "stagelync.com"
   },
   {
@@ -630,6 +644,20 @@
    "score": 3,
    "foundAt": "2026-12-24",
    "source": "atibaia.com.br"
+  },
+  {
+   "id": "5entertain-dance-bands",
+   "title": "Five Entertainment: dance bands de 5, 6 o 7 para cruceros",
+   "org": "Five Entertainment Management",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://www.5entertain.com/jobs/dance-band",
+   "summary": "Agencia con postulación online sin costo y contratos de unos 3 a 6 meses. Prefieren experiencia en dance band y piden inglés; la búsqueda aparte para una naviera de lujo exige sexteto y más de 400 temas. Los avisos no muestran fecha, así que hay que confirmar que sigan activos.",
+   "action": "Postular en la web como quinteto con teclado, con video y repertorio, y confirmar que la búsqueda siga abierta.",
+   "score": 5,
+   "foundAt": "2026-12-24",
+   "source": "5entertain.com"
   }
  ]
 }
