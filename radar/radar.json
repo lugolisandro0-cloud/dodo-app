@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T19:50:48Z",
+ "actualizado": "2026-12-25T22:50:53Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -756,6 +756,20 @@
    "score": 4,
    "foundAt": "2026-12-25",
    "source": "noticias.perfil.com"
+  },
+  {
+   "id": "grand-hotel-punta-huma",
+   "title": "Música en vivo en The Grand Hotel (Punta del Este)",
+   "org": "The Grand Hotel Punta del Este",
+   "kind": "hotel",
+   "country": "Uruguay",
+   "deadline": "",
+   "url": "https://www.elobservador.com.uy/brand-studio/conoce-la-agenda-verano-the-grand-hotel-punta-del-este-fiestas-y-artistas-internacionales-n6067320",
+   "summary": "Hotel con programación musical para el verano 2026-2027, incluido su bar en la terraza (HUMA). No es una convocatoria abierta: es un contacto para ofrecerse, y el link es una nota patrocinada del 21 de diciembre. La agenda ya tiene artistas anunciados y no sabemos si quedan fechas.",
+   "action": "Buscar el contacto de eventos del hotel y ofrecer fechas de enero y febrero, y también fiestas privadas, con video y repertorio.",
+   "score": 4,
+   "foundAt": "2026-12-25",
+   "source": "elobservador.com.uy"
   }
  ]
 }
