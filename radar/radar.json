@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T01:50:59Z",
+ "actualizado": "2026-12-26T04:50:54Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -140,6 +140,20 @@
    "score": 4,
    "foundAt": "2026-12-21",
    "source": "princesscruisesentertainment.com"
+  },
+  {
+   "id": "cacador-credenciamento-001-2026",
+   "title": "Credenciamiento de artistas para eventos municipales en Caçador (Santa Catarina)",
+   "org": "Secretaria Municipal de Cultura de Caçador",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "2027-02-02",
+   "url": "https://cacador.sc.gov.br/licitacao/credenciamento-n-o-001-2026-processo-administrativo-n-o-001-2026/",
+   "summary": "El municipio arma un registro de artistas y trabajadores de la cultura para contratar en sus eventos durante 2027. No pudimos leer el edital: falta confirmar el plazo y si aceptan bandas extranjeras o sin CNPJ brasileño.",
+   "action": "Leer el edital 001/2026, confirmar requisitos y, si aceptan bandas de afuera, inscribirse por el protocolo digital de la prefeitura.",
+   "score": 3,
+   "foundAt": "2026-12-26",
+   "source": "cacador.sc.gov.br"
   },
   {
    "id": "ew-royal-caribbean-bandas",
