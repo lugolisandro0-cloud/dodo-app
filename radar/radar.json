@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T16:50:45Z",
+ "actualizado": "2026-12-26T19:50:47Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -154,6 +154,20 @@
    "score": 3,
    "foundAt": "2026-12-26",
    "source": "cacador.sc.gov.br"
+  },
+  {
+   "id": "ew-bandas-djs-feb27",
+   "title": "Músicos, bandas, dúos y DJs para cruceros (cierra 2/2/2027)",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-02-02",
+   "url": "https://www.entertainersworldwidejobs.com/duo-jobs/cruise-ship",
+   "summary": "Aviso general que incluye bandas, abierto a miembros de todo el mundo, con postulación online desde el 3 de agosto de 2026. Lo vimos en el buscador sin poder abrirlo: no se ve la naviera, el pago ni qué formato de banda piden, y el link lleva al listado.",
+   "action": "Buscar en el listado el aviso que cierra el 2 de febrero de 2027, confirmar si toman bandas de 4 o 5 y postular con video, fotos y repertorio.",
+   "score": 5,
+   "foundAt": "2026-12-26",
+   "source": "entertainersworldwidejobs.com"
   },
   {
    "id": "ew-royal-caribbean-bandas",
@@ -350,6 +364,20 @@
    "score": 5,
    "foundAt": "2026-12-23",
    "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "luxo-de-festa-brasilia-2027",
+   "title": "Luxo de Festa 2027: congreso de fiestas y eventos en Brasilia",
+   "org": "Luxo de Festa (Congresso Nacional de Festas & Eventos)",
+   "kind": "otro",
+   "country": "Brasil",
+   "deadline": "2027-11-09",
+   "url": "https://www.correiodamanha.com.br/colunistas/brasilianas/2026/11/337622-brasilianas-luxo-de-festa-cresce-amplia-agenda-internacional-e-confirma-edicao-de-2027.html",
+   "summary": "Congreso del mercado de bodas y fiestas de lujo, anunciado por la prensa para el 9 y 10 de noviembre de 2027 en Brasilia; la última edición reunió a unas 400 personas. La fecha cargada es la del evento, no un cierre de inscripción, y no encontramos página oficial de 2027.",
+   "action": "Seguir el anuncio de la organización y evaluar si conviene ir a hacer contactos o proponerse para tocar.",
+   "score": 3,
+   "foundAt": "2026-12-26",
+   "source": "correiodamanha.com.br"
   },
   {
    "id": "ew-cover-bands-dic27",
