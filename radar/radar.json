@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T13:50:41Z",
+ "actualizado": "2026-12-26T16:50:45Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -840,6 +840,20 @@
    "score": 4,
    "foundAt": "2026-12-26",
    "source": "musiciansforcruises.com"
+  },
+  {
+   "id": "playa-del-norte-pinamar",
+   "title": "Música en vivo en Playa del Norte (Pinamar Norte)",
+   "org": "Playa del Norte",
+   "kind": "otro",
+   "country": "Argentina",
+   "deadline": "",
+   "url": "https://www.ambito.com/lifestyle/gastronomia-musica-y-experiencias-frente-al-mar-vivir-el-verano-pinamar-n6359152",
+   "summary": "Complejo de playa con sector de eventos y escenario, que este enero programa recitales gratuitos y DJ sets. No es una convocatoria: es un lugar para ofrecerse, y la grilla de enero ya parece armada.",
+   "action": "Escribirles con el video de la banda y ofrecerse para fechas de febrero y para eventos privados en el complejo.",
+   "score": 4,
+   "foundAt": "2026-12-26",
+   "source": "ambito.com"
   }
  ]
 }
