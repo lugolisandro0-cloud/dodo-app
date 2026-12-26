@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T07:50:45Z",
+ "actualizado": "2026-12-26T10:50:44Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -294,6 +294,20 @@
    "score": 4,
    "foundAt": "2026-11-23",
    "source": "mercado.com.ar"
+  },
+  {
+   "id": "chapadao-do-sul-credenciamento-007-2026",
+   "title": "Credenciamiento de bandas y artistas en Chapadão do Sul (Mato Grosso do Sul)",
+   "org": "Prefeitura de Chapadão do Sul",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "2027-09-15",
+   "url": "https://www.ocorreionews.com.br/2026/09/15/1-prefeitura-de-chapadao-do-sul-abre-credenciamento-para-artistas-bandas-djs-e-tecnicos-de-eventos/",
+   "summary": "El municipio arma un registro de bandas, cantantes, DJs y técnicos para sus eventos, abierto hasta el 15 de septiembre de 2027 según la prensa local. No encontramos el edital: falta confirmar si aceptan bandas extranjeras o sin CNPJ, y queda lejos.",
+   "action": "Buscar el edital 007/2026 en la web de la prefeitura y confirmar si aceptan bandas de afuera antes de armar papeles.",
+   "score": 3,
+   "foundAt": "2026-12-26",
+   "source": "ocorreionews.com.br"
   },
   {
    "id": "ew-house-bands-4-5",
@@ -784,6 +798,20 @@
    "score": 4,
    "foundAt": "2026-12-25",
    "source": "elobservador.com.uy"
+  },
+  {
+   "id": "premier-entertainment-party-bands",
+   "title": "Premier Entertainment: party bands y cuartetos para cruceros",
+   "org": "Premier Entertainment International",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://premierentertainmentint.com/",
+   "summary": "Agencia que representa dúos, tríos, cuartetos y party bands para cruceros, con repertorio amplio y buena presencia en escena. No pudimos abrir la web: falta confirmar qué búsquedas tienen abiertas hoy y si toman bandas de Sudamérica.",
+   "action": "Entrar a la web, confirmar que siguen tomando party bands y mandar video, fotos, bio y lista de temas.",
+   "score": 5,
+   "foundAt": "2026-12-26",
+   "source": "premierentertainmentint.com"
   }
  ]
 }
