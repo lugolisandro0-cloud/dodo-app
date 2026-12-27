@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T04:51:02Z",
+ "actualizado": "2026-12-27T07:50:50Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -924,6 +924,20 @@
    "score": 4,
    "foundAt": "2026-12-27",
    "source": "g5noticias.cl"
+  },
+  {
+   "id": "canoas-credenciamento-393-2025",
+   "title": "Credenciamiento de grupos y artistas de música en Canoas (Rio Grande do Sul)",
+   "org": "Prefeitura de Canoas",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "",
+   "url": "https://www.canoas.rs.gov.br/licitacoes/edital-no-393-2025-credenciamento-de-grupos-e-ou-artistas-individuais-da-area-da-musica/",
+   "summary": "La ciudad, vecina de Porto Alegre, arma un registro de grupos y solistas de música para sus eventos, abierto por tiempo indeterminado. No pudimos ver los cachés ni si aceptan bandas extranjeras.",
+   "action": "Leer el edital, confirmar por mail (projetosculturais@canoas.rs.gov.br) si una banda argentina puede anotarse y qué papeles piden.",
+   "score": 3,
+   "foundAt": "2026-12-27",
+   "source": "canoas.rs.gov.br"
   }
  ]
 }
