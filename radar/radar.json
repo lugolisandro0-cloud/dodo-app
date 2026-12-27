@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T01:50:30Z",
+ "actualizado": "2026-12-27T04:51:02Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -168,6 +168,20 @@
    "score": 5,
    "foundAt": "2026-12-26",
    "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "morretes-credenciamento-001-2026",
+   "title": "Credenciamiento de bandas y artistas en Morretes (litoral de Paraná)",
+   "org": "Prefeitura de Morretes",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "2027-02-03",
+   "url": "https://morretes.pr.gov.br/uploads/pagina/arquivos/EDITAL-DE-CREDENCIAMENTO-ARTISTAS.pdf",
+   "summary": "Registro municipal para contratar bandas y músicos en eventos de la ciudad, con inscripción por formulario online y revisión mensual. No pudimos abrir el edital completo: hay que confirmar si aceptan bandas extranjeras o si piden empresa brasileña.",
+   "action": "Leer los requisitos del edital y, si se puede (o con un productor brasileño), inscribirse antes del 3 de febrero.",
+   "score": 3,
+   "foundAt": "2026-12-27",
+   "source": "morretes.pr.gov.br"
   },
   {
    "id": "ew-royal-caribbean-bandas",
@@ -882,6 +896,34 @@
    "score": 4,
    "foundAt": "2026-12-26",
    "source": "ambito.com"
+  },
+  {
+   "id": "wedding-fest-uruguay",
+   "title": "Wedding Fest Uruguay: expo de bodas en Montevideo",
+   "org": "Vivanto Event Planner",
+   "kind": "otro",
+   "country": "Uruguay",
+   "deadline": "",
+   "url": "https://uy.linkedin.com/in/vivanto-event-planner-2a072b288",
+   "summary": "Expo de bodas con más de 100 expositores, desfiles y charlas; la edición 2026 fue en septiembre en el LATU. Todavía no encontramos fecha para 2027.",
+   "action": "Escribirles a los organizadores para preguntar por la edición 2027 y ofrecerse como expositores o para tocar en vivo en la expo.",
+   "score": 4,
+   "foundAt": "2026-12-27",
+   "source": "linkedin.com"
+  },
+  {
+   "id": "expo-matrimonios-chile",
+   "title": "Expo Matrimonios: feria de bodas en Santiago",
+   "org": "Expo Matrimonios",
+   "kind": "otro",
+   "country": "Chile",
+   "deadline": "",
+   "url": "https://g5noticias.cl/2026/03/23/expo-matrimonios-2026-el-epicentro-de-las-bodas-en-chile-regresa-al-metropolitan-santiago/",
+   "summary": "Feria de proveedores de casamientos que en 2026 se hizo a fines de marzo en Metropolitan Santiago. Todavía no encontramos confirmada la edición 2027.",
+   "action": "Contactar a la organización, confirmar si hay edición 2027 y preguntar costos de stand o la posibilidad de hacer un show en vivo.",
+   "score": 4,
+   "foundAt": "2026-12-27",
+   "source": "g5noticias.cl"
   }
  ]
 }
