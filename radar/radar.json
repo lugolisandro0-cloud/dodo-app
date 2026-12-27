@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T13:50:49Z",
+ "actualizado": "2026-12-27T16:50:55Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -37,9 +37,9 @@
    "country": "Argentina",
    "deadline": "2027-01-10",
    "url": "https://www.eqsnotas.com/cultura/-esquel-convoca-artistas-eventos-verano-2027_a6b29a6eabb0dae32c22baec3",
-   "summary": "Suman artistas a la programación municipal del verano, con inscripción del 21 de diciembre al 10 de enero. No se ve si pagan cachet o traslados ni si aceptan bandas de afuera; lo vimos en el buscador sin poder abrir la nota.",
-   "action": "Preguntar a la Subsecretaría de Cultura si toman bandas de Buenos Aires y quién cubre el viaje; el formulario está en sus redes.",
-   "score": 3,
+   "summary": "Suman artistas a la programación municipal del verano, con inscripción online hasta el 10 de enero. Según la prensa local, está dirigida a artistas de Esquel, Trevelin y localidades de la comarca.",
+   "action": "No hace falta anotarse, salvo que el municipio confirme que toma bandas de Buenos Aires.",
+   "score": 2,
    "foundAt": "2026-12-23",
    "source": "eqsnotas.com"
   },
@@ -196,6 +196,20 @@
    "score": 6,
    "foundAt": "2026-12-21",
    "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "balneario-picarras-credenciamento-2026",
+   "title": "Credenciamiento de artistas en Balneário Piçarras (Santa Catarina)",
+   "org": "Prefeitura de Balneário Piçarras",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "2027-02-27",
+   "url": "https://www.jornaldosbairros.tv/noticia/92083/prefeitura-lanca-edital-multientidades-para-credenciamento-de-artistas-em-balneario-picarras",
+   "summary": "Registro municipal de artistas, abierto a personas y empresas con al menos dos años de trayectoria comprobable. Lo vimos en el buscador sin poder abrir la nota: falta confirmar si aceptan bandas extranjeras o piden CNPJ.",
+   "action": "Pedir el edital a la prefeitura y confirmar si pueden anotarse desde Argentina o a través de un productor local.",
+   "score": 3,
+   "foundAt": "2026-12-27",
+   "source": "jornaldosbairros.tv"
   },
   {
    "id": "bc-credenciamento-fcbc",
@@ -966,6 +980,34 @@
    "score": 6,
    "foundAt": "2026-12-27",
    "source": "stagelync.com"
+  },
+  {
+   "id": "cerro-amigo-el-bolson-verano-2027",
+   "title": "Conciertos de verano 2027 en Cerro Amigo (El Bolsón)",
+   "org": "Cerro Amigo",
+   "kind": "evento",
+   "country": "Argentina",
+   "deadline": "",
+   "url": "https://www.red43.com.ar/nota/2026-12-24-12-14-25-cerro-amigo-busca-musicos-y-artistas-para-su-agenda-de-verano-2027-en-el-bolson",
+   "summary": "Buscan propuestas de músicos y artistas para conciertos de jueves a domingo durante el verano. Lo vimos en el buscador sin poder abrir la nota: no se ve si pagan cachet o viaje, ni si entra una banda completa.",
+   "action": "Consultar al 2944 232716 (número que figura en la nota) por cachet, traslado y formato, y sumarlo solo si arman gira por la Patagonia.",
+   "score": 3,
+   "foundAt": "2026-12-27",
+   "source": "red43.com.ar"
+  },
+  {
+   "id": "itapema-credenciamento-2026",
+   "title": "Credenciamiento de artistas en Itapema (Santa Catarina)",
+   "org": "Prefeitura de Itapema",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "",
+   "url": "https://hojesc.com/prefeitura-de-itapema-abre-credenciamento-para-artistas-e-produtores-culturais/",
+   "summary": "Registro de músicos y otros artistas que abrió en mayo de 2026, con contratos iniciales de 12 meses y sin garantía de contratación. No pudimos abrir la nota: falta confirmar si sigue abierto y si aceptan bandas de afuera.",
+   "action": "Confirmar con la prefeitura si la inscripción sigue abierta y qué documentación piden a una banda extranjera.",
+   "score": 3,
+   "foundAt": "2026-12-27",
+   "source": "hojesc.com"
   }
  ]
 }
