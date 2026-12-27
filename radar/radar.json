@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T10:51:08Z",
+ "actualizado": "2026-12-27T13:50:49Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -952,6 +952,20 @@
    "score": 4,
    "foundAt": "2026-12-27",
    "source": "cl.linkedin.com"
+  },
+  {
+   "id": "stagelync-hoteles-eventos-2027",
+   "title": "Agencia arma plantel 2027 de bandas para hoteles, resorts y eventos",
+   "org": "Agencia de entretenimiento (vía StageLync, no se ve el nombre)",
+   "kind": "hotel",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://stagelync.com/pro/jobs-and-auditions/jobs-and-auditions-for-singers-and-vocalists",
+   "summary": "Buscan bandas en vivo, dúos, cantantes, instrumentistas y DJs para trabajos en hoteles, resorts y eventos de todo el mundo en la temporada 2027. Lo vimos en el buscador sin poder abrirlo: faltan confirmar pago, fecha de cierre y si toman bandas de Sudamérica.",
+   "action": "Buscar el aviso en el listado de cantantes de StageLync (puede pedir cuenta paga), confirmar condiciones y mandar video, fotos y repertorio.",
+   "score": 6,
+   "foundAt": "2026-12-27",
+   "source": "stagelync.com"
   }
  ]
 }
