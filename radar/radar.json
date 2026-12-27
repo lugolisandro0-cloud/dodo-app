@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T07:50:50Z",
+ "actualizado": "2026-12-27T10:51:08Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -938,6 +938,20 @@
    "score": 3,
    "foundAt": "2026-12-27",
    "source": "canoas.rs.gov.br"
+  },
+  {
+   "id": "santiago-wedding-summit",
+   "title": "Santiago Wedding Summit: encuentro de la industria de bodas en Chile",
+   "org": "Santiago Wedding Summit",
+   "kind": "evento",
+   "country": "Chile",
+   "deadline": "",
+   "url": "https://cl.linkedin.com/in/santiago-wedding-summit",
+   "summary": "Reúne a wedding planners, hoteles y proveedores de bodas. Las últimas ediciones que vimos fueron en agosto y la de 2027 todavía no tiene fecha publicada; lo vimos en el buscador, sin poder abrir su sitio.",
+   "action": "Escribirles para preguntar por la edición 2027 y ofrecer un show corto a cambio de presencia ante los planners.",
+   "score": 4,
+   "foundAt": "2026-12-27",
+   "source": "cl.linkedin.com"
   }
  ]
 }
