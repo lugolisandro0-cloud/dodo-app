@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T16:50:30Z",
+ "actualizado": "2026-12-28T19:50:41Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -224,6 +224,20 @@
    "score": 4,
    "foundAt": "2026-12-14",
    "source": "culturabc.com.br"
+  },
+  {
+   "id": "stagelync-audiciones-remotas-jun27",
+   "title": "Audiciones remotas de músicos para cruceros (31/5 al 4/6/2027)",
+   "org": "Naviera sin identificar (aviso en StageLync)",
+   "kind": "crucero",
+   "country": "Internacional (online)",
+   "deadline": "2027-05-01",
+   "url": "https://stagelync.com/pro/jobs-and-auditions/jobs-and-auditions-for-musicians-and-music-performers",
+   "summary": "Una naviera toma audiciones por internet para músicos de house band, dúos y guitarristas que cantan, con inscripción del 1 de noviembre de 2026 al 1 de mayo de 2027. Lo vimos en el buscador sin poder abrirlo: no se ve qué naviera es y parece apuntar a músicos sueltos, no a bandas armadas.",
+   "action": "Si a algún integrante le interesa ir por su cuenta o en dúo, buscar el aviso en StageLync e inscribirse antes del 1 de mayo.",
+   "score": 3,
+   "foundAt": "2026-12-28",
+   "source": "stagelync.com"
   },
   {
    "id": "ew-artistas-cruceros-may27",
