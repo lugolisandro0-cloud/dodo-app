@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T04:50:36Z",
+ "actualizado": "2026-12-29T07:50:57Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -447,6 +447,20 @@
    "action": "Buscar en Entertainers Worldwide la versión que cierra el 4 de diciembre de 2027, confirmar formato y postular con video y repertorio.",
    "score": 6,
    "foundAt": "2026-12-25",
+   "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "ew-bandas-cuartetos-dic27",
+   "title": "Bandas, dúos, tríos y cuartetos para una naviera (cierra 10/12/2027)",
+   "org": "Entertainers Worldwide (solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-12-10",
+   "url": "https://www.entertainersworldwidejobs.com/musician-jobs/cruise-ship",
+   "summary": "Aviso abierto a todo el mundo, con postulación online desde el 8 de diciembre de 2026, que incluye cuartetos y puestos de house band. Lo vimos en el buscador sin poder abrirlo: no se ve la naviera, el estilo ni si toman bandas de 5, y el link lleva al listado.",
+   "action": "Buscar en el listado el aviso que cierra el 10 de diciembre de 2027, confirmar formato y postular con video, fotos y repertorio.",
+   "score": 6,
+   "foundAt": "2026-12-29",
    "source": "entertainersworldwidejobs.com"
   },
   {
@@ -1050,6 +1064,20 @@
    "score": 3,
    "foundAt": "2026-12-28",
    "source": "lacapitalmdp.com"
+  },
+  {
+   "id": "bariloche-carnaval-2027",
+   "title": "Carnaval 2027 en Bariloche: convocatoria a bandas",
+   "org": "Subsecretaría de Cultura de Bariloche y Movimiento Carnavalero",
+   "kind": "festival",
+   "country": "Argentina",
+   "deadline": "",
+   "url": "https://www.anbariloche.com.ar/noticias/2026/12/28/126378-lanzaron-la-convocatoria-para-musicos-y-bailarines-del-carnaval-2027",
+   "summary": "Buscan bandas, dúos, solistas y grupos de danza para los festejos de febrero de 2027 (el finde largo es del 6 al 9). La inscripción es online. Lo vimos en el buscador sin poder abrir la nota: falta confirmar cuándo cierra, si pagan y si aceptan bandas de afuera.",
+   "action": "Buscar el formulario en el Instagram @culturabariloche y preguntar si toman bandas de Buenos Aires y si cubren cachet o viáticos.",
+   "score": 3,
+   "foundAt": "2026-12-29",
+   "source": "anbariloche.com.ar"
   }
  ]
 }
