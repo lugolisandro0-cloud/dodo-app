@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T22:50:26Z",
+ "actualizado": "2026-12-29T01:50:36Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -1036,6 +1036,20 @@
    "score": 3,
    "foundAt": "2026-12-27",
    "source": "hojesc.com"
+  },
+  {
+   "id": "que-suba-la-marea-2027",
+   "title": "Festival Que Suba la Marea 2027 (Mar del Plata)",
+   "org": "Festival Que Suba la Marea",
+   "kind": "festival",
+   "country": "Argentina",
+   "deadline": "",
+   "url": "https://www.lacapitalmdp.com/festival-que-suba-la-marea-mar-del-plata-es-una-ciudad-solidaria/",
+   "summary": "Festival solidario de rock, previsto para octubre de 2027, con inscripción abierta a bandas de Mar del Plata, la costa y el interior. La grilla se publicaría entre fines de diciembre y principios de enero. Lo vimos en el buscador sin poder abrir la nota: falta confirmar el formulario, si pagan y si aceptan pop/funk.",
+   "action": "Escribirles ya a los organizadores por redes, antes de que cierren la grilla, y preguntar si toman bandas de Buenos Aires y si hay cachet.",
+   "score": 3,
+   "foundAt": "2026-12-28",
+   "source": "lacapitalmdp.com"
   }
  ]
 }
