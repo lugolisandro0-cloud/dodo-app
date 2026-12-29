@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T19:50:22Z",
+ "actualizado": "2026-12-29T22:50:30Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -210,6 +210,20 @@
    "score": 3,
    "foundAt": "2026-12-27",
    "source": "jornaldosbairros.tv"
+  },
+  {
+   "id": "ew-party-bands-5-mar27",
+   "title": "Party bands de 5 y otros músicos para cruceros (cierra 8/3/2027)",
+   "org": "Entertainers Worldwide (agencia, solo miembros)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-03-08",
+   "url": "https://www.entertainersworldwidejobs.com/live-band-jobs/cruise-ship",
+   "summary": "Aviso para músicos profesionales que incluye party bands de 5 integrantes entre los formatos buscados. Lo vimos en el buscador sin poder abrirlo: falta confirmar la agencia, el pago y si aceptan bandas de cualquier país.",
+   "action": "Buscar en el listado \"Musicians Wanted For Cruise Ship Contracts\", confirmar requisitos y postular el perfil de DODO como party band de 5.",
+   "score": 6,
+   "foundAt": "2026-12-29",
+   "source": "entertainersworldwidejobs.com"
   },
   {
    "id": "bc-credenciamento-fcbc",
@@ -1092,6 +1106,20 @@
    "score": 3,
    "foundAt": "2026-12-29",
    "source": "anbariloche.com.ar"
+  },
+  {
+   "id": "mfc-costa-live-business",
+   "title": "Party bands de 5 integrantes para Costa Cruceros",
+   "org": "Live Business (para Costa Cruises)",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://www.musiciansforcruises.com/jobs/livebusiness.html",
+   "summary": "Buscan artistas residentes para próximos contratos en Costa, y las party bands de 5 están entre los formatos. Piden STCW, examen médico ENG1 y vacunas; el pago no figura. Lo vimos en el buscador sin poder abrirlo: falta confirmar que siga vigente.",
+   "action": "Abrir el aviso, confirmar que siga abierto y qué certificados piden antes de contratar, y postular con video en vivo y repertorio.",
+   "score": 6,
+   "foundAt": "2026-12-29",
+   "source": "musiciansforcruises.com"
   }
  ]
 }
