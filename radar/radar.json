@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T10:50:57Z",
+ "actualizado": "2027-01-01T13:50:48Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -983,14 +983,14 @@
   },
   {
    "id": "premier-entertainment-party-bands",
-   "title": "Premier Entertainment: party bands y cuartetos para cruceros",
+   "title": "Premier Entertainment: party bands de 4 a 6 para cruceros",
    "org": "Premier Entertainment International",
    "kind": "crucero",
    "country": "Internacional",
    "deadline": "",
-   "url": "https://premierentertainmentint.com/",
-   "summary": "Agencia que representa dúos, tríos, cuartetos y party bands para cruceros, con repertorio amplio y buena presencia en escena. No pudimos abrir la web: falta confirmar qué búsquedas tienen abiertas hoy y si toman bandas de Sudamérica.",
-   "action": "Entrar a la web, confirmar que siguen tomando party bands y mandar video, fotos, bio y lista de temas.",
+   "url": "https://premierentertainmentint.com/careers/party-band-4-6-piece/",
+   "summary": "Agencia con una página propia para party bands de 4 a 6: pide al menos 250 temas, sobre todo rock and roll y pop, y dos shows de 45 minutos para el salón principal. Lo vimos en el buscador sin poder abrir la página: falta confirmar que la búsqueda siga activa y si toman bandas de Sudamérica.",
+   "action": "Preparar bio, fotos, lista de 250 temas y video de clips cortos (máximo 10 minutos), y postular desde la web.",
    "score": 5,
    "foundAt": "2026-12-26",
    "source": "premierentertainmentint.com"
@@ -1204,6 +1204,34 @@
    "score": 6,
    "foundAt": "2027-01-01",
    "source": "princesscruisesentertainment.com"
+  },
+  {
+   "id": "landau-party-bands",
+   "title": "Landau Music: party bands de 4 o 5 para cruceros",
+   "org": "Landau Music",
+   "kind": "crucero",
+   "country": "Internacional (online)",
+   "deadline": "",
+   "url": "https://www.landaumusic.com/apply/",
+   "summary": "Agencia de música para cruceros con formulario online que incluye la categoría party band; la formación típica que describe es la de DODO: teclado, bajo, batería, guitarra y voz. Dice que no cobra comisión y pide unos 200 temas, 21 años cumplidos y contratos de 3 a 8 meses. Lo vimos en el buscador sin poder abrir la página: falta confirmar que tomen bandas de Sudamérica ahora.",
+   "action": "Completar el formulario con un video de unos diez clips de 30 segundos, lista de temas, historial de shows y disponibilidad.",
+   "score": 7,
+   "foundAt": "2027-01-01",
+   "source": "landaumusic.com"
+  },
+  {
+   "id": "perform-agency-roster",
+   "title": "The Perform Agency: sumarse al plantel para hoteles, bodas y corporativos",
+   "org": "The Perform Agency",
+   "kind": "evento",
+   "country": "Internacional",
+   "deadline": "",
+   "url": "https://theperformagency.com/",
+   "summary": "Agencia que dice colocar bandas y otros artistas en resorts, bodas y eventos corporativos de más de 50 países, e invita a artistas a sumarse a su plantel. No vimos un aviso puntual para bandas ni las comisiones, y no pudimos abrir la web.",
+   "action": "Escribirles desde la web con video y bio, y preguntar si toman bandas de Sudamérica y qué comisión cobran antes de firmar nada.",
+   "score": 4,
+   "foundAt": "2027-01-01",
+   "source": "theperformagency.com"
   }
  ]
 }
