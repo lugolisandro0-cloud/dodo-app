@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T07:50:45Z",
+ "actualizado": "2027-01-01T10:50:57Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -1176,6 +1176,34 @@
    "score": 6,
    "foundAt": "2026-12-29",
    "source": "musiciansforcruises.com"
+  },
+  {
+   "id": "melody-party-bands",
+   "title": "Melody Entertainment: party bands de 5 o 6 para cruceros",
+   "org": "Melody Entertainment",
+   "kind": "crucero",
+   "country": "Internacional (online)",
+   "deadline": "",
+   "url": "http://www.melody-entertainment.com/aplica-ya/",
+   "summary": "Agencia en español que coloca bandas en cruceros y hoteles, con audición online para artistas de cualquier país; dice que no cobra comisión ni inscripción. Para party band pide 5 o 6 integrantes, al menos una voz femenina y más de 150 temas. Lo vimos en el buscador sin poder abrir la página: falta confirmar que estén tomando bandas ahora.",
+   "action": "Postular en su web con foto grupal, CV de cada integrante, lista de más de 150 temas por género y un video en vivo con 6 a 10 canciones.",
+   "score": 7,
+   "foundAt": "2027-01-01",
+   "source": "melody-entertainment.com"
+  },
+  {
+   "id": "princess-party-bands-5-6",
+   "title": "Princess Cruises: party bands de 5 o 6 integrantes",
+   "org": "Princess Cruises",
+   "kind": "crucero",
+   "country": "Internacional (online)",
+   "deadline": "",
+   "url": "https://www.princesscruisesentertainment.com/careers/musicians/party-bands-5-6-piece/677",
+   "summary": "La naviera recibe postulaciones directas de party bands por formulario online, sin fecha de cierre a la vista. Pide al menos tres integrantes que puedan ser voz principal, unos 300 temas de estilos variados e inglés. Lo vimos en el buscador sin poder abrir la página.",
+   "action": "Si van con teclado y llegan a tres voces principales, postular con video en YouTube y lista de temas; si no, sumar voces y repertorio antes.",
+   "score": 6,
+   "foundAt": "2027-01-01",
+   "source": "princesscruisesentertainment.com"
   }
  ]
 }
