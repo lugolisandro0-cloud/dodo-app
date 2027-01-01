@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T22:50:30Z",
+ "actualizado": "2027-01-01T01:50:44Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -184,6 +184,20 @@
    "source": "morretes.pr.gov.br"
   },
   {
+   "id": "coisas-de-noiva-joinville-2027",
+   "title": "Coisas de Noiva 2027: encuentro de bodas en Joinville",
+   "org": "Coisas de Noiva",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "2027-02-03",
+   "url": "https://noivasonline.com/eventos-para-noivas.htm",
+   "summary": "Evento para novias en Joinville (Santa Catarina), el 2 y 3 de febrero de 2027 en el Joinville Square Garden. La fecha sale de un calendario de terceros: falta confirmarla con la organización.",
+   "action": "Escribirle a la organización para confirmar la fecha y preguntar si toman proveedores de música o bandas para tocar.",
+   "score": 3,
+   "foundAt": "2026-12-31",
+   "source": "noivasonline.com"
+  },
+  {
    "id": "ew-royal-caribbean-bandas",
    "title": "Bandas para cruceros (aviso general, cierra 4/2/2027)",
    "org": "Entertainers Worldwide (agencia, solo miembros)",
@@ -254,6 +268,20 @@
    "source": "culturabc.com.br"
   },
   {
+   "id": "mostra-noivas-porto-alegre-2027",
+   "title": "Mostra Noivas 2027: feria de casamientos en Porto Alegre",
+   "org": "Mostra Noivas",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "2027-04-11",
+   "url": "https://doity.com.br/mostra-noivas",
+   "summary": "Feria de casamientos del 9 al 11 de abril de 2027 en el BarraShoppingSul de Porto Alegre, la capital brasileña más cercana a Uruguay. La fecha sale de un calendario de terceros: falta confirmarla con la organización.",
+   "action": "Consultar a la organización por stands para proveedores y por shows en vivo durante la feria.",
+   "score": 4,
+   "foundAt": "2026-12-31",
+   "source": "noivasonline.com"
+  },
+  {
    "id": "stagelync-audiciones-remotas-jun27",
    "title": "Audiciones remotas de músicos para cruceros (31/5 al 4/6/2027)",
    "org": "Naviera sin identificar (aviso en StageLync)",
@@ -322,6 +350,20 @@
    "score": 6,
    "foundAt": "2026-12-23",
    "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "noivas-debutantes-curitiba-2027",
+   "title": "Feira Noivas & Debutantes 2027: casamientos y 15 en Curitiba",
+   "org": "Feira Noivas & Debutantes",
+   "kind": "evento",
+   "country": "Brasil",
+   "deadline": "2027-06-20",
+   "url": "https://feiranoivasedebutantes.com.br/",
+   "summary": "Feria de casamientos y fiestas de 15, del 18 al 20 de junio de 2027 en el Centro de Eventos Positivo de Curitiba. La fecha sale de un calendario de terceros: falta confirmarla con la organización.",
+   "action": "Escribir por la web de la feria para pedir condiciones de expositor y ofrecer un show en vivo.",
+   "score": 4,
+   "foundAt": "2026-12-31",
+   "source": "noivasonline.com"
   },
   {
    "id": "ew-bandas-cruceros-hoteles-jun27",
