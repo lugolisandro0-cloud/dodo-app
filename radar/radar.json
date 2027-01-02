@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T01:50:36Z",
+ "actualizado": "2027-01-02T04:50:55Z",
  "items": [
   {
    "id": "playa-union-verano-2027",
@@ -26,6 +26,20 @@
    "summary": "Aviso abierto a bandas de todo el mundo, con postulación online y 10% de comisión. Encaja justo con el formato de DODO. En el buscador aparecen copias con cierres distintos: varias a principios de enero de 2027 y la más nueva, del 24 de diciembre de 2026, con plazo hasta el 1 de enero de 2028. Dejamos la fecha más temprana por las dudas.",
    "action": "Crear el perfil de la banda en Entertainers Worldwide y postular con video, lista de temas y fotos.",
    "score": 9,
+   "foundAt": "2026-11-15",
+   "source": "entertainersworldwidejobs.com"
+  },
+  {
+   "id": "ew-live-bands",
+   "title": "Bandas en vivo para cruceros (varias agencias)",
+   "org": "Entertainers Worldwide",
+   "kind": "crucero",
+   "country": "Internacional",
+   "deadline": "2027-01-07",
+   "url": "https://www.entertainersworldwidejobs.com/live-band-jobs/cruise-ship",
+   "summary": "Listado con decenas de avisos de bandas en vivo para cruceros, que se va renovando, cada uno con su propio cierre. El más urgente pide party bands de 4, 5 y 6 integrantes y cierra el 7 de enero de 2027; otros vencen hasta mediados de enero.",
+   "action": "Postular antes del 7 de enero al aviso de party bands de 4, 5 y 6, y revisar el resto del listado.",
+   "score": 7,
    "foundAt": "2026-11-15",
    "source": "entertainersworldwidejobs.com"
   },
@@ -69,20 +83,6 @@
    "action": "Si pueden armar un set latino, entrar con la cuenta de Entertainers Worldwide, confirmar formato y comisión, y postular con video y repertorio antes del 11 de enero.",
    "score": 5,
    "foundAt": "2026-12-24",
-   "source": "entertainersworldwidejobs.com"
-  },
-  {
-   "id": "ew-live-bands",
-   "title": "Bandas en vivo para cruceros (varias agencias)",
-   "org": "Entertainers Worldwide",
-   "kind": "crucero",
-   "country": "Internacional",
-   "deadline": "2027-01-13",
-   "url": "https://www.entertainersworldwidejobs.com/live-band-jobs/cruise-ship",
-   "summary": "Listado con decenas de avisos de bandas en vivo para cruceros, que se va renovando. Cada aviso tiene su propio cierre: varios vencen en la primera quincena de enero de 2027.",
-   "action": "Revisar el listado y postular a los que piden bandas de 4 a 6 integrantes.",
-   "score": 7,
-   "foundAt": "2026-11-15",
    "source": "entertainersworldwidejobs.com"
   },
   {
